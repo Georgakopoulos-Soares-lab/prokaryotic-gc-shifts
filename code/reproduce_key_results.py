@@ -64,7 +64,18 @@ C = g.independent_contrasts(trees, np.column_stack([gc[rows], size[rows], M[:, [
 Y, Z = C[:, 0], C[:, 1]; Y = Y - Z * (Z @ Y) / (Z @ Z); X = C[:, 2:] - np.outer(Z, Z @ C[:, 2:]) / (Z @ Z); beta = (X * Y[:, None]).sum(0) / (X ** 2).sum(0)
 se = np.sqrt(((Y[:, None] - X * beta) ** 2).sum(0) / (len(Y) - 2) / (X ** 2).sum(0)); tt = pd.Series(beta / se, index=keep)
 check("regression: mutY effect (points)", beta[keep.index("COG1194")], 2.1, 0.06); check("regression: mutY rank", (tt > tt["COG1194"]).sum() + 1, 49)
+
 # 5. eukaryotic comparison: GC at fourfold sites of Malassezia cuniculi, the only one of 20 species without mutY
 m = pd.read_csv(HERE.parent / "source_data" / "suppfig2a_malassezia.csv"); k = m.mutY_present == 1; c = m[~k].iloc[0]
 check("M. cuniculi fourfold GC (%)", c.fourfold_GC_pct, 69.6, 0.05); check("M. cuniculi fourfold GC expected (%)", np.polyval(np.polyfit(m.twofold_GC_pct[k], m.fourfold_GC_pct[k], 2), c.twofold_GC_pct), 79.2, 0.05)
+# 6. outgroup comparison: GC after inferred loss and gain of mutY (KEGG species pairs)
+o = pd.read_csv(HERE.parent / "source_data" / "fig4c_mutY_gain_loss.csv"); has, lacks = "GC_minus_outgroup_with_mutY", "GC_minus_outgroup_without_mutY"
+for change, n, turned, a, other, b in (("loss", 255, lacks, -5.2, has, -1.6), ("gain", 50, has, 6.7, lacks, 1.4)):
+    w = o[o.inferred_mutY_change == change]; check(f"inferred {change}: species pairs", len(w), n)
+    check(f"inferred {change}: GC of the lineage that changed", w[turned].mean(), a, 0.05); check(f"inferred {change}: GC of its sister", w[other].mean(), b, 0.05)
+
+# 7. distance from equilibrium in species with and without mutY
+e = pd.read_csv(DATA / "equilibrium_gap_triplets.csv"); gap = "logit_gap_minus_similar_GC_median"; without, present = e[gap][e.mutY_present == 0], e[gap][e.mutY_present == 1]
+check("triplets without mutY", len(without), 142); check("triplets with mutY", len(present), 820); check("equilibrium test, P", stats.mannwhitneyu(without, present).pvalue, 0.41, 0.005)
+
 print(f"{sum(report)} of {len(report)} checks agree with the manuscript"); sys.exit(0 if all(report) else 1)

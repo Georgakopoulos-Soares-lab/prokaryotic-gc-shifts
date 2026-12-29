@@ -1,4 +1,8 @@
+"""Predict genes with Pyrodigal and search them for repair and replication genes with PyHMMER.
 
+Usage: CS_WORKDIR=<working folder> python search_repair_genes.py <part>
+Reads genomes and tables from <working folder>/.cache and writes proteins and gene calls there.
+"""
 import pyrodigal,pyhmmer,gzip,os,sys,pickle,time,numpy as np,pandas as pd
 WD=os.environ['CS_WORKDIR']+'/.cache/'; G=WD+'genomes/'; part=int(sys.argv[1]); 
 R=pd.read_pickle(WD+'gtdb/R.pkl');PA=pd.read_pickle(WD+'gtdb/PA.pkl'); need=[int(x) for x in pickle.load(open(WD+'gl.pkl','rb'))]
@@ -52,8 +56,8 @@ while pend:
         if os.path.exists(f) and time.time()-os.path.getmtime(f)>5:
             try: done[i]=one(i)
             except Exception as e: fail.append((i,repr(e)[:200]))
-            if len(done)%20==0: pickle.dump((done,fail),open(WD+f'hmm2b_{part}.pkl','wb')); print(len(done),len(fail),round(time.time()-t0),fail[-1:],flush=True)
+            if len(done)%20==0: pickle.dump((done,fail),open(WD+f'hmm2_{part}.pkl','wb')); print(len(done),len(fail),round(time.time()-t0),fail[-1:],flush=True)
         else: rest.append(i)
     if fin and len(rest)==len(pend): break
     pend=rest; time.sleep(2)
-pickle.dump((done,fail),open(WD+f'hmm2b_{part}.pkl','wb')); open(WD+f'hmm2b_{part}.done','w').write(str(len(done)))
+pickle.dump((done,fail),open(WD+f'hmm2_{part}.pkl','wb')); open(WD+f'hmm2_{part}.done','w').write(str(len(done)))

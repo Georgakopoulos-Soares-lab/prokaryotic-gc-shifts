@@ -1,4 +1,4 @@
-
+/* Counts single-genome, rare and common variants at fourfold-degenerate sites within species (poly). Compile: gcc -O3 -shared -fPIC -o within_species_variants.so within_species_variants.c */
 #include <stdint.h>
 #include <string.h>
 #include <stdlib.h>
@@ -31,20 +31,23 @@ void bm(int N,const int*par,const double*len,const double*x,const uint8_t*isT,co
   if(a>1e-12){mup[i]=bb/a;vup[i]=1/a;}else{mup[i]=0;vup[i]=1e300;}}
 }
 
-/* trios: A,B,O genome ids. out: spec[t][4][4] ancestral->derived, inv[t][4]; div counts */
-long triob(const char*b,long L,int N,int nt,const int*tr,int32_t*spec,int32_t*inv,int32_t*dv,int64_t*off,int32_t*len){
+/* polymorphism within species. sp start pointers into mem[] (genome ids). out per species: cls 0 singleton,1 rare(2..10%),2 common(>10%), each 4x4 major->minor; inv[4]; stats */
+long poly(const char*b,long L,int N,int ns,const int*st,const int*mem,int32_t*out,int32_t*inv,int32_t*used,int64_t*off,int32_t*len,int maxsing){
  int m[256];for(int i=0;i<256;i++)m[i]=-1;m['A']=m['a']=0;m['C']=m['c']=1;m['G']=m['g']=2;m['T']=m['t']=3;
  int four[16]={0};four[1]=four[7]=four[5]=four[6]=four[11]=four[9]=four[10]=four[13]=1;
  for(int i=0;i<N;i++)len[i]=0; long p=0;
  while(p<L){ if(b[p]!='>'){p++;continue;} long q=p+1;while(q<L&&b[q]!='\n'&&b[q]!=' ')q++; int id=look(b+p+1,q-p-1);while(q<L&&b[q]!='\n')q++;q++;
   long s=q; while(q<L&&b[q]!='\n')q++; if(id>=0){off[id]=s;len[id]=q-s;} while(q<L&&b[q]!='>')q++; p=q;}
- long used=0;
- for(int t=0;t<nt;t++){int A=tr[3*t],B=tr[3*t+1],O=tr[3*t+2]; if(!len[A]||len[A]!=len[B]||len[A]!=len[O]||len[A]%3)continue;
-  const char*a=b+off[A],*c=b+off[B],*o=b+off[O];int nc=len[A]/3; int same=0,tot=0;int32_t sp[16]={0},iv[4]={0},d[3]={0};
-  for(int k=1;k<nc-1;k++){int a1=m[(unsigned char)a[3*k]],a2=m[(unsigned char)a[3*k+1]],a3=m[(unsigned char)a[3*k+2]];int c1=m[(unsigned char)c[3*k]],c2=m[(unsigned char)c[3*k+1]],c3=m[(unsigned char)c[3*k+2]];int o1=m[(unsigned char)o[3*k]],o2=m[(unsigned char)o[3*k+1]],o3=m[(unsigned char)o[3*k+2]];
-   if((a1|a2|a3|c1|c2|c3|o1|o2|o3)<0)continue; tot++; if(!(a1==c1&&a1==o1&&a2==c2&&a2==o2))continue; same++; if(!four[a1*4+a2])continue;
-   d[0]++; if(a3!=c3)d[1]++; if(a3!=o3)d[2]++;
-   if(c3==o3){ if(a3==o3)iv[a3]++; else sp[c3*4+a3]++; } }
-  if(tot<30||same<0.55*tot)continue; used++;
-  for(int k=0;k<16;k++)spec[16*t+k]+=sp[k];for(int k=0;k<4;k++)inv[4*t+k]+=iv[k];for(int k=0;k<3;k++)dv[3*t+k]+=d[k];}
- return used;}
+ long tot=0; int*ids=malloc(sizeof(int)*100000); int*sc=malloc(sizeof(int)*100000); int*ev=malloc(sizeof(int)*200000);
+ for(int s=0;s<ns;s++){ int n0=st[s+1]-st[s]; const int*g=mem+st[s]; int best=0,bl=0;
+  for(int i=0;i<n0;i++){int l=len[g[i]]; if(!l||l%3)continue; int c=0;for(int j=0;j<n0;j++)c+=len[g[j]]==l; if(c>best){best=c;bl=l;} if(best*2>n0)break;}
+  if(best<8)continue; int n=0;for(int i=0;i<n0;i++)if(len[g[i]]==bl)ids[n++]=g[i]; for(int i=0;i<n;i++)sc[i]=0;
+  int nc=bl/3,ne=0; tot++; used[2*s]++; used[2*s+1]+=n;
+  for(int k=1;k<nc-1;k++){ const char*r=b+off[ids[0]]+3*k; int a1=m[(unsigned char)r[0]],a2=m[(unsigned char)r[1]]; if(a1<0||a2<0||!four[a1*4+a2])continue;
+   int c[4]={0},okk=1,l1=-1; for(int i=0;i<n;i++){const char*x=b+off[ids[i]]+3*k;int x3=m[(unsigned char)x[2]]; if(m[(unsigned char)x[0]]!=a1||m[(unsigned char)x[1]]!=a2||x3<0){okk=0;break;} c[x3]++;}
+   if(!okk)continue; int M=0;for(int j=1;j<4;j++)if(c[j]>c[M])M=j; int nal=0,mi=-1;for(int j=0;j<4;j++)if(j!=M&&c[j]){nal++;mi=j;}
+   if(nal==0){inv[4*s+M]++;continue;} if(nal>1)continue;
+   if(c[mi]==1){ for(int i=0;i<n;i++)if(m[(unsigned char)b[off[ids[i]]+3*k+2]]==mi){l1=i;break;} sc[l1]++; if(ne<100000){ev[2*ne]=l1;ev[2*ne+1]=M*4+mi;ne++;} }
+   else out[48*s+(c[mi]*10<=n?16:32)+M*4+mi]++; }
+  for(int e=0;e<ne;e++) if(sc[ev[2*e]]<=maxsing) out[48*s+ev[2*e+1]]++; }
+ free(ids);free(sc);free(ev); return tot;}

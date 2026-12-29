@@ -1,4 +1,4 @@
-
+/* Assigns substitutions at fourfold-degenerate sites in triplets of species by parsimony (trio). Compile: gcc -O3 -shared -fPIC -o species_triplet_substitutions.so species_triplet_substitutions.c */
 #include <stdint.h>
 #include <string.h>
 #include <stdlib.h>

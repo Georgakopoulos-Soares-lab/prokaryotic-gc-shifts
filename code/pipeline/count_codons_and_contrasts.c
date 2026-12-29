@@ -1,4 +1,4 @@
-
+/* Counts codons of conserved genes in all genomes (parse) and computes Brownian-motion contrasts on a tree. Compile: gcc -O3 -shared -fPIC -o count_codons_and_contrasts.so count_codons_and_contrasts.c */
 #include <stdint.h>
 #include <string.h>
 #include <stdlib.h>
