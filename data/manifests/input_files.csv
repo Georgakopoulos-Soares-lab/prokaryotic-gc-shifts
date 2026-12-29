@@ -1,0 +1,21 @@
+dataset,location,md5
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/ar53_metadata_r232.tsv.gz,0f51fe6f01b4ccbf0d9bab6c07df87af
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/bac120_metadata_r232.tsv.gz,0ba4237077b65cfc5556e1d8be797485
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/ar53_r232.tree,8796f5c6240b857f718e356537efdf1c
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/bac120_r232.tree,a8b589ffabbf41ebd7e8ab45795b8e6a
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/genomic_files_all/ar53_marker_genes_all_r232.tar.gz,8707609ad842d83ae82283d21336438e
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/genomic_files_all/bac120_marker_genes_all_r232.tar.gz,8ec137fc5fd67c0371003f331d7f1d9f
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/genomic_files_reps/ar53_marker_genes_reps_r232.tar.gz,3de32ea7611dc6befc565f3e85dbf973
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/genomic_files_reps/bac120_marker_genes_reps_r232.tar.gz,a5f43f03f1683f46d0840f674cbd110a
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/auxillary_files/ar53_msa_marker_info_r232.tsv,c8297dcc24922af8fc81c0d5d129fb47
+GTDB release 232,https://data.gtdb.ecogenomic.org/releases/release232/232.0/auxillary_files/bac120_msa_marker_info_r232.tsv,ae3089920861297423a31626f328264b
+COG 2024,https://ftp.ncbi.nlm.nih.gov/pub/COG/COG2024/data/COGorg24.faa.gz,664b003570a2dc0b0268870711cab17e
+COG 2024,https://ftp.ncbi.nlm.nih.gov/pub/COG/COG2024/data/cog-24.cog.csv,6e0ba7bbd09eb422a545f5c75fff4355
+COG 2024,https://ftp.ncbi.nlm.nih.gov/pub/COG/COG2024/data/cog-24.def.tab,1df3d05b4ca26144bc9a975f21ccd695
+COG 2024,https://ftp.ncbi.nlm.nih.gov/pub/COG/COG2024/data/cog-24.fun.tab,47e95258577aa11b5840f4431e8ce66e
+NCBI protein family models (downloaded 28 December 2026),https://ftp.ncbi.nlm.nih.gov/hmm/current/hmm_PGAP.tsv,c772de7fe157ee1934da400a7e210e0f
+NCBI protein family models (downloaded 28 December 2026),https://ftp.ncbi.nlm.nih.gov/hmm/current/hmm_PGAP.HMM.tgz,35314817a8c30ad6a0efb98bb68a9fde
+LTEE-Ecoli curated mutation lists,https://doi.org/10.5281/zenodo.7447457,
+KEGG orthology,https://rest.kegg.jp,
+BXD mouse mutations (commit 8f705d59d94b9a4d753f4fbd702e4b82e755b681),https://github.com/tomsasani/bxd_mutator_manuscript,
+NCBI eukaryotic genomes (accessions in eukaryote_genomes.csv),https://ftp.ncbi.nlm.nih.gov/genomes/all/,

@@ -1,0 +1,13 @@
+direction,substitution,branches,relative_rate_median,ci95_low,ci95_high
+GC-gaining,G:C>A:T,91,0.2717,0.2283,0.321
+GC-gaining,G:C>T:A,91,0.2814,0.2337,0.3468
+GC-gaining,A:T>G:C,91,1.6876,1.4876,1.9082
+GC-gaining,A:T>C:G,91,2.1069,1.8894,2.2522
+GC-gaining,G:C>C:G,91,1.5286,1.4125,1.6331
+GC-gaining,A:T>T:A,91,0.4506,0.4081,0.5304
+GC-losing,G:C>A:T,133,1.7392,1.6064,1.8522
+GC-losing,G:C>T:A,133,1.9346,1.7564,2.2111
+GC-losing,A:T>G:C,133,0.3724,0.3311,0.4358
+GC-losing,A:T>C:G,133,0.4581,0.3847,0.5282
+GC-losing,G:C>C:G,133,0.4926,0.4486,0.5268
+GC-losing,A:T>T:A,133,1.3045,1.1647,1.3919

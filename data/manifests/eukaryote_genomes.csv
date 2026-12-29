@@ -1,0 +1,707 @@
+assembly_accession,organism,phylum,class,order,family,genomic_GC_pct,twofold_GC_pct,fourfold_GC_pct,proteins,best_MutY_score,endonuclease_III_score_of_same_protein,mutY_call
+GCA_000166175.1,Microbotryum lychnidis-dioicae p1A1 Lamole,Basidiomycota,Microbotryomycetes,Microbotryales,Microbotryaceae,55.5,65.134,63.914,7819,270.51,58.693,present
+GCA_000227395.2,Trypanosoma congolense IL3000,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,47.5,52.576,52.74,5984,230.331,47.87,present
+GCA_000230245.1,Sporisorium reilianum SRZ2,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,60.0,77.604,73.783,6673,260.268,40.728,present
+GCA_000230595.3,Edhazardia aedis USNM 41457,Microsporidia,,,Culicosporidae,22.5,26.306,25.668,4190,0.0,23.176,not detected
+GCA_000277445.1,Polysphondylium violaceum,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,32.0,28.051,24.923,10622,281.663,60.924,present
+GCA_000292725.1,Saccharomyces arboricola H-6,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,39.0,39.211,35.424,3659,0.0,22.239,not detected
+GCA_000312925.2,Taphrina deformans PYCC 5710,Ascomycota,Taphrinomycetes,Taphrinales,Taphrinaceae,49.5,54.683,49.514,4663,269.305,55.504,present
+GCA_000315895.1,Millerozyma farinosa CBS 7064,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,41.5,46.117,37.058,11175,0.0,0.0,not detected
+GCA_000316135.1,Trachipleistophora hominis,Microsporidia,,,Pleistophoridae,34.0,43.993,42.907,3212,0.0,0.0,not detected
+GCA_000326105.1,Saccharomyces cerevisiae x Saccharomyces kudriavzevii VIN7,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,39.0,39.827,36.112,9143,0.0,24.933,not detected
+GCA_000344705.1,Candida maltosa Xu316,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,34.0,26.045,27.121,5986,0.0,0.0,not detected
+GCA_000383075.1,Nosema bombycis CQ1,Microsporidia,,,Nosematidae,31.0,23.288,25.281,4468,0.0,21.588,not detected
+GCA_000385855.2,Anncaliia algerae PRA109,Microsporidia,,,Tubulinosematidae,23.0,22.473,18.32,5245,0.0,0.0,not detected
+GCA_000412225.2,[Ashbya] aceris (nom. inval.),Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,51.5,60.261,59.103,4487,0.0,0.0,not detected
+GCA_000430065.1,Spraguea lophii 42_110,Microsporidia,,,Spragueidae,23.5,15.137,16.071,2499,0.0,22.763,not detected
+GCA_000442495.1,Strigomonas culicis,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,54.5,76.227,78.713,12083,215.857,52.188,present
+GCA_000447185.1,Vairimorpha apis BRL 01,Microsporidia,,,Nosematidae,19.0,15.108,12.642,2764,21.966,71.278,not detected
+GCA_000499445.1,Eimeria praecox,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,46.0,55.426,40.711,7635,0.0,57.007,not detected
+GCA_000499725.1,Eimeria brunetti,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,48.0,58.196,49.046,8711,36.385,0.0,ambiguous
+GCA_000507425.3,Kwoniella heveanensis CBS 569,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,52.0,60.984,51.216,7871,114.309,30.256,present
+GCA_000517465.1,Moesziomyces aphidis,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,61.0,76.76,73.423,6011,248.455,46.324,present
+GCA_000582765.1,Phytomonas sp. EM1,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,48.0,52.974,58.468,6381,218.892,52.635,present
+GCA_000711775.1,Oxytricha trifallax,Ciliophora,Spirotrichea,Sporadotrichida,Oxytrichidae,28.5,41.081,28.842,810,,,not detected
+GCA_000751175.1,Stylonychia lemnae,Ciliophora,Spirotrichea,Sporadotrichida,Oxytrichidae,31.5,36.302,21.853,20740,20.958,28.898,not detected
+GCA_000820885.1,Kluyveromyces dobzhanskii CBS 2104,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,41.5,47.261,36.513,4957,0.0,23.385,not detected
+GCA_000982615.1,Phytomonas sp. Hart1,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,46.0,50.101,58.581,6451,226.562,45.747,present
+GCA_001007165.2,Phaffia rhodozyma,Basidiomycota,Tremellomycetes,Cystofilobasidiales,Mrakiaceae,47.5,54.065,44.285,6380,253.322,53.412,present
+GCA_001179505.1,Vitrella brassicaformis,,,,Vitrellaceae,58.0,75.144,69.715,23034,254.422,72.993,present
+GCA_001235845.1,Perkinsela sp. CCAP 1560/4,Euglenozoa,Kinetoplastea,Prokinetoplastida,Perkinselidae,47.0,49.681,51.699,5252,276.217,66.243,present
+GCA_001275005.1,Chrysochromulina tobinii,Haptophyta,,Prymnesiales,Chrysochromulinaceae,63.5,79.872,79.637,16765,174.87,60.637,present
+GCA_001299535.1,Leptomonas seymouri,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,55.5,71.535,66.859,8485,205.626,47.338,present
+GCA_001432165.1,Pseudoloma neurophilia,Microsporidia,,,,29.5,22.864,20.668,3644,0.0,0.0,not detected
+GCA_001447515.1,Pseudocohnilembus persalinus,Ciliophora,Oligohymenophorea,Philasterida,Pseudocohnilembidae,19.0,20.694,20.249,13179,0.0,0.0,not detected
+GCA_001460835.1,Bodo saltans,Euglenozoa,Kinetoplastea,Eubodonida,Bodonidae,52.0,60.771,52.16,18190,212.031,59.225,present
+GCA_001541205.1,Rhodotorula sp. JG-1b,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,60.5,76.462,74.175,6681,265.648,54.703,present
+GCA_001543975.1,Giardia duodenalis assemblage B,Fornicata,,Diplomonadida,Hexamitidae,47.0,50.067,41.226,4910,47.671,101.68,not detected
+GCA_001600855.1,Saitozyma sp. JCM 24511,Basidiomycota,Tremellomycetes,Tremellales,Trimorphomycetaceae,59.0,73.853,69.779,10190,242.707,53.323,present
+GCA_001606155.1,Tieghemostelium lacteum,Evosea,Eumycetozoa,Dictyosteliales,Raperosteliaceae,30.0,23.752,12.396,10225,300.5,80.138,present
+GCA_001642415.1,Nematocida ironsii,Microsporidia,,,,33.5,37.763,28.87,2709,0.0,18.372,not detected
+GCA_001645005.2,Tilletia caries,Basidiomycota,Exobasidiomycetes,Tilletiales,Tilletiaceae,56.5,70.024,64.637,9952,226.013,45.888,present
+GCA_001645015.2,Tilletia indica,Basidiomycota,Exobasidiomycetes,Tilletiales,Tilletiaceae,55.0,66.644,57.038,9664,219.332,49.764,present
+GCA_001645045.2,Tilletia controversa,Basidiomycota,Exobasidiomycetes,Tilletiales,Tilletiaceae,56.5,70.267,64.352,9887,222.466,45.926,present
+GCA_001645055.2,Tilletia walkeri,Basidiomycota,Exobasidiomycetes,Tilletiales,Tilletiaceae,55.0,66.634,56.893,7881,227.511,48.611,present
+GCA_001661245.1,Pachysolen tannophilus NRRL Y-2460,Ascomycota,Pichiomycetes,Alaninales,Pachysolenaceae,30.0,18.083,16.44,5666,0.0,25.896,not detected
+GCA_001661315.1,Nadsonia fulvescens var. elongata DSM 6958,Ascomycota,Dipodascomycetes,Dipodascales,,39.5,36.121,35.786,5649,0.0,20.077,not detected
+GCA_001661425.1,Ogataea arabinofermentans,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,34.5,27.02,18.542,5830,0.0,21.653,not detected
+GCA_001661475.1,Tortispora caseinolytica NRRL Y-17796,Ascomycota,Trigonopsidomycetes,Trigonopsidales,Trigonopsidaceae,45.5,49.462,41.583,4657,0.0,27.85,not detected
+GCA_001664025.1,Hanseniaspora valbyensis NRRL Y-1626,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,26.5,21.028,12.342,4772,0.0,0.0,not detected
+GCA_001708105.1,Komagataella pastoris,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,41.5,42.76,33.387,5057,0.0,0.0,not detected
+GCA_001750085.1,Fragilariopsis cylindrus CCMP1102,Bacillariophyta,Bacillariophyceae,Bacillariales,Bacillariaceae,38.5,31.033,28.821,18111,217.624,47.069,present
+GCA_001875675.1,Amphiamblys sp. WSBS2006,Microsporidia,,,Amphiacanthidae,50.5,65.002,59.808,3642,73.931,121.847,not detected
+GCA_001970955.1,Stentor coeruleus,Ciliophora,Heterotrichea,Heterotrichida,Stentoridae,29.5,23.333,19.399,31426,74.279,121.129,not detected
+GCA_001984395.2,Zygosaccharomyces parabailii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,42.5,44.373,40.462,10086,0.0,0.0,not detected
+GCA_002007985.1,[Candida] boidinii,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,32.5,23.73,16.544,5181,0.0,24.651,not detected
+GCA_002081675.1,Ecytonucleospora hepatopenaei,Microsporidia,,,Enterocytozoonidae,25.5,22.855,18.504,2536,27.714,47.573,not detected
+GCA_002087885.1,Hepatospora eriocheir,Microsporidia,,,Hepatosporidae,22.5,17.704,11.525,2691,0.0,0.0,not detected
+GCA_002087915.1,Enterospora canceri,Microsporidia,,,Enterocytozoonidae,40.0,51.735,34.011,2169,31.211,86.415,not detected
+GCA_002105055.1,Leucosporidium creatinivorum,Basidiomycota,Microbotryomycetes,Leucosporidiales,Leucosporidiaceae,58.5,77.443,62.952,9854,214.686,64.113,present
+GCA_002105065.1,Naematelia encephala,Basidiomycota,Tremellomycetes,Tremellales,Naemateliaceae,49.5,51.048,43.446,7964,128.282,36.531,present
+GCA_002794465.1,Paramicrosporidium saccamoebae,Rozellomycota,,,,47.5,46.039,49.226,3766,0.0,0.0,not detected
+GCA_002897355.1,Hondaea fermentalgiana,,Bigyra,Thraustochytrida,Thraustochytriidae,57.0,63.765,64.544,11853,288.324,65.418,present
+GCA_002900925.1,Lachancea quebecensis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,46.5,55.749,47.858,5074,0.0,20.566,not detected
+GCA_002922495.1,Rhodotorula taiwanensis,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,61.5,78.02,74.468,7014,264.683,58.195,present
+GCA_003024175.1,Planoprotostelium fungivorum,Evosea,Variosea,Cavosteliida,Cavosteliaceae,48.0,61.154,48.7,17124,293.335,71.658,present
+GCA_003144125.1,Testicularia cyperi,Basidiomycota,Ustilaginomycetes,Ustilaginales,Anthracoideaceae,56.5,68.986,62.864,7069,214.391,40.514,present
+GCA_003144235.1,Violaceomyces palustris,Basidiomycota,Ustilaginomycetes,Violaceomycetales,Violaceomycetaceae,54.5,73.774,61.7,8058,232.867,45.559,present
+GCA_003205855.1,Petasospora fabianii,Ascomycota,Saccharomycetes,Phaffomycetales,Wickerhamomycetaceae,44.5,52.205,31.565,5674,0.0,0.0,not detected
+GCA_003327735.1,Candida viswanathii,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,44.5,58.346,47.626,10841,0.0,0.0,not detected
+GCA_003568945.1,Kipferlia bialata,Fornicata,,,,48.0,75.279,56.949,17269,45.378,74.106,not detected
+GCA_003614695.1,Australozyma monospora,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,51.0,70.507,66.195,4777,0.0,26.214,not detected
+GCA_003614725.1,Rozella allomycis CSF55,Rozellomycota,,,,35.0,30.675,30.546,6687,0.0,0.0,not detected
+GCA_003676015.1,Meyerozyma sp. JA9,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,47.5,54.982,52.891,5016,0.0,21.378,not detected
+GCA_003676035.1,Spathaspora sp. JA1,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,34.5,22.334,23.564,5253,0.0,0.0,not detected
+GCA_003942215.1,Saitozyma podzolica,Basidiomycota,Tremellomycetes,Tremellales,Trimorphomycetaceae,59.0,73.149,68.583,10224,248.176,56.593,present
+GCA_004000155.1,Tubulinosema ratisbonensis,Microsporidia,,,Tubulinosematidae,23.0,22.553,18.311,3013,0.0,0.0,not detected
+GCA_004217705.1,Metschnikowia pulcherrima,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,46.0,54.452,55.242,5800,0.0,0.0,not detected
+GCA_004325035.1,Hamiltosporidium magnivora,Microsporidia,,,Dubosqiidae,25.5,18.956,20.962,4180,0.0,19.749,not detected
+GCA_004369235.1,Perkinsus sp. BL_2016,Perkinsozoa,,Perkinsida,Perkinsidae,45.5,45.851,44.126,692,,,not detected
+GCA_004565275.1,Nannochloropsis salina CCMP1776,,Eustigmatophyceae,Eustigmatales,Monodopsidaceae,55.0,64.209,67.291,8919,22.189,21.004,ambiguous
+GCA_004931855.1,Pichia inconspicua,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,35.0,26.456,18.01,5051,0.0,0.0,not detected
+GCA_005059875.1,Rhodotorula sp. CCFEE 5036,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,60.5,76.795,74.217,6434,0.0,25.02,not detected
+GCA_005406065.1,Metschnikowia sp. JCM 33374,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,43.5,51.474,47.998,6658,0.0,22.444,not detected
+GCA_005406105.1,Zygosaccharomyces mellis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,39.0,34.222,29.852,4740,0.0,23.275,not detected
+GCA_006247105.1,Giardia muris,Fornicata,,Diplomonadida,Hexamitidae,54.5,60.761,57.142,4660,48.551,96.204,not detected
+GCA_006352295.1,Rhodotorula diobovata,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,67.0,89.217,83.613,7970,273.036,53.247,present
+GCA_006369765.1,Halteria grandinella,Ciliophora,Spirotrichea,Sporadotrichida,Halteriidae,43.0,51.965,44.674,17815,20.166,24.563,not detected
+GCA_007210665.1,Cryptosporidium tyzzeri,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,30.5,25.527,17.316,3979,0.0,23.775,not detected
+GCA_008065275.1,Vanrija humicola,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,63.0,85.796,77.188,4376,248.96,55.68,present
+GCA_008330625.1,Cafeteria roenbergensis,,Bigyra,Bicosoecida,Cafeteriaceae,70.5,89.36,82.546,8098,236.935,47.371,present
+GCA_008355005.1,Cryptococcus floricola,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,53.5,61.384,58.505,8190,245.699,58.667,present
+GCA_008704605.1,Blastobotrys ciferrii,Ascomycota,Dipodascomycetes,Dipodascales,Trichomonascaceae,47.5,52.558,48.663,6903,0.0,0.0,not detected
+GCA_009428275.1,Tilletia laevis,Basidiomycota,Exobasidiomycetes,Tilletiales,Tilletiaceae,56.5,70.2,64.474,9799,225.881,45.836,present
+GCA_009650685.1,Cryptococcus hyracis,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.0,51.372,45.008,6207,192.27,47.98,present
+GCA_009731335.1,Leishmania tarentolae,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,70.644,63.564,8703,215.951,48.028,present
+GCA_009731375.1,Paulinella micropora,Cercozoa,Imbricatea,Euglyphida,Paulinellidae,44.0,28.154,25.577,899,,,not detected
+GCA_009859145.1,Andalucia godoyi,,Jakobea,Jakobida,Andaluciidae,50.0,53.559,52.116,1027,317.471,71.759,present
+GCA_009938135.1,Malassezia furfur,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,65.0,78.968,84.364,4533,229.783,42.378,present
+GCA_011022315.1,Saccharomyces pastorianus,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,39.0,39.867,35.74,10760,0.0,26.646,not detected
+GCA_013115115.1,Perkinsus olseni,Perkinsozoa,,Perkinsida,Perkinsidae,52.0,61.269,54.089,10702,0.0,25.139,not detected
+GCA_013115145.1,Perkinsus chesapeaki,Perkinsozoa,,Perkinsida,Perkinsidae,46.5,51.818,45.331,10986,0.0,0.0,not detected
+GCA_013305595.1,Geotrichum candidum,Ascomycota,Dipodascomycetes,Dipodascales,Dipodascaceae,41.5,58.726,50.659,5253,53.202,111.603,not detected
+GCA_013305805.1,Geotrichum galactomycetum,Ascomycota,Dipodascomycetes,Dipodascales,Dipodascaceae,40.0,55.407,49.869,4730,0.0,0.0,not detected
+GCA_013305925.1,Geotrichum reessii,Ascomycota,Dipodascomycetes,Dipodascales,Dipodascaceae,36.0,53.889,39.288,3063,,,not detected
+GCA_013372465.2,Nitzschia sp. Nitz4,Bacillariophyta,Bacillariophyceae,Bacillariales,Bacillariaceae,48.0,48.836,44.233,9592,214.932,40.908,present
+GCA_013423385.1,Naganishia liquefaciens,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,53.5,58.015,58.136,6883,250.936,55.346,present
+GCA_014529505.1,Cryptosporidium felis,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,39.5,42.212,38.567,3775,0.0,22.469,not detected
+GCA_014805555.1,Astathelohania contejeani,Microsporidia,,,Astathelohaniidae,27.0,22.868,23.539,2865,0.0,24.499,not detected
+GCA_014805705.1,Cucumispora dikerogammari,Microsporidia,,,,26.0,25.466,28.303,4599,0.0,24.23,not detected
+GCA_015476325.1,Cardiosporidium cionae,Apicomplexa,Aconoidasida,Nephromycida,,34.5,27.776,31.42,4566,246.902,67.14,present
+GCA_015832245.1,Nosema granulosis,Microsporidia,,,Nosematidae,31.5,35.426,25.872,3639,0.0,20.126,not detected
+GCA_016255985.1,Dictyocoela roeselum,Microsporidia,,,,35.5,42.701,47.749,1201,0.0,20.916,not detected
+GCA_016256075.1,Dictyocoela muelleri,Microsporidia,,,,26.0,21.935,23.018,6442,0.0,30.29,not detected
+GCA_016584175.1,Maudiozyma exigua,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,33.5,26.767,19.953,5416,0.0,20.704,not detected
+GCA_016584195.1,Pichia californica,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,29.0,12.672,8.523,5330,0.0,21.225,not detected
+GCA_017301755.1,Pneumocystis wakefieldiae,Ascomycota,Pneumocystomycetes,Pneumocystales,Pneumocystaceae,30.0,18.645,21.126,3182,261.929,46.244,present
+GCA_017311285.1,Pneumocystis oryctolagi,Ascomycota,Pneumocystomycetes,Pneumocystales,Pneumocystaceae,28.5,16.493,19.214,2856,269.636,62.152,present
+GCA_017506865.1,Tribonema minus,,Xanthophyceae,Tribonematales,Tribonemataceae,57.0,78.904,75.406,18284,196.694,52.306,present
+GCA_017635955.1,Yarrowia sp. B02,Ascomycota,Dipodascomycetes,Dipodascales,,51.0,79.652,62.345,6543,0.0,0.0,not detected
+GCA_017639365.1,Yarrowia sp. E02,Ascomycota,Dipodascomycetes,Dipodascales,,46.5,65.15,48.897,6371,0.0,0.0,not detected
+GCA_017639385.1,Yarrowia sp. C11,Ascomycota,Dipodascomycetes,Dipodascales,,46.5,65.147,48.909,6375,0.0,0.0,not detected
+GCA_017788925.1,Pneumocystis canis,Ascomycota,Pneumocystomycetes,Pneumocystales,Pneumocystaceae,26.0,13.526,15.711,3075,275.831,52.093,present
+GCA_018127085.1,Pneumocystis sp. 'macacae',Ascomycota,Pneumocystomycetes,Pneumocystales,Pneumocystaceae,29.0,19.025,21.519,3390,275.173,49.944,present
+GCA_018398725.1,Babesia divergens,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,45.5,51.704,46.581,4094,18.561,25.609,not detected
+GCA_019188245.1,Novymonas esmeraldas,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,62.5,88.258,81.066,8397,206.136,49.995,present
+GCA_019359905.1,Candida africana,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,33.5,25.749,23.337,2850,,,not detected
+GCA_019448385.1,Diacronema lutheri,Haptophyta,Pavlovophyceae,Pavlovales,Pavlovaceae,73.5,85.956,88.134,14446,258.548,35.021,present
+GCA_019828565.1,Carpediemonas membranifera,Fornicata,,,,57.0,77.992,69.322,8272,56.938,139.905,not detected
+GCA_019972555.1,Ustilago shanxiensis,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,52.0,,,5,,,"present in genome, not annotated"
+GCA_020536175.1,Waltiozyma mucosa,Ascomycota,Saccharomycetes,Phaffomycetales,Wickerhamomycetaceae,31.0,20.621,19.168,5971,0.0,28.693,not detected
+GCA_020536225.1,Waltiozyma pijperi,Ascomycota,Saccharomycetes,Phaffomycetales,Wickerhamomycetaceae,42.0,50.577,36.545,10149,0.0,25.437,not detected
+GCA_020536535.1,Pelomyxa schiedti,Evosea,,Pelobiontida,Pelomyxidae,46.5,51.977,43.658,19876,22.521,0.0,ambiguous
+GCA_020885515.1,Braarudosphaera bigelowii,Haptophyta,,Zygodiscales,Braarudosphaeraceae,31.0,18.72,15.413,1186,,,not detected
+GCA_021927905.1,Chaetoceros tenuissimus,Bacillariophyta,Thalassiosirophyceae,Chaetocerotales,Chaetocerotaceae,39.0,34.542,25.316,18866,226.529,55.105,present
+GCA_022533605.1,Komagataella kurtzmanii,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,41.0,42.412,33.038,4791,21.121,0.0,ambiguous
+GCA_022605425.2,Hamiltosporidium tvaerminnensis,Microsporidia,,,Dubosqiidae,26.5,19.859,20.823,3595,0.0,19.273,not detected
+GCA_022925895.1,Fragilaria crotonensis,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,47.5,50.532,46.629,25803,231.736,58.778,present
+GCA_022963115.1,Ustilago tritici,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,52.5,63.316,49.676,6809,242.399,42.34,present
+GCA_022963125.1,Ustilago nuda,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,52.0,62.57,49.106,6887,247.596,43.848,present
+GCA_022963135.1,Ustilago loliicola,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,53.5,68.741,51.916,5248,0.0,0.0,"present in genome, not annotated"
+GCA_023647555.1,Pancytospora philotis,Microsporidia,,,,55.0,74.947,76.16,2836,0.0,19.046,not detected
+GCA_023705535.2,Babesia ovis,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,44.0,49.63,40.162,3419,19.407,26.261,not detected
+GCA_024181965.1,Aduncisulcus paluster,Fornicata,,,,39.0,32.725,31.932,15316,44.005,94.953,not detected
+GCA_024243835.1,Enteropsectra breve,Microsporidia,,,,36.5,43.008,40.222,3531,0.0,0.0,not detected
+GCA_024243935.1,Nematocida sp. AWRm79,Microsporidia,,,,33.5,37.493,28.574,2804,,,not detected
+GCA_024243955.1,Pancytospora epiphaga,Microsporidia,,,,36.0,36.558,31.872,2966,0.0,0.0,not detected
+GCA_024243985.1,Nematocida sp. LUAm3,Microsporidia,,,,38.0,46.167,37.448,2274,21.367,21.433,not detected
+GCA_024244025.1,Nematocida sp. LUAm2,Microsporidia,,,,38.0,46.091,37.332,2251,21.367,21.433,not detected
+GCA_024244035.1,Nematocida sp. LUAm1,Microsporidia,,,,38.0,46.039,37.27,2269,19.384,0.0,ambiguous
+GCA_024244045.1,Nematocida sp. AWRm80,Microsporidia,,,,36.5,43.241,27.821,2159,24.61,40.619,not detected
+GCA_024244055.1,Nematocida sp. AWRm78,Microsporidia,,,,33.5,37.594,28.862,2793,,,not detected
+GCA_024244115.1,Nematocida sp. AWRm77,Microsporidia,,,,46.0,63.776,51.4,2197,,,not detected
+GCA_024322255.1,Naganishia albida,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,54.0,60.972,61.417,6828,242.387,54.941,present
+GCA_024364755.1,Pseudohyphozyma bogoriensis,Basidiomycota,Microbotryomycetes,,Chrysozymaceae,57.0,77.899,67.189,7847,244.907,51.081,present
+GCA_024970365.1,Leishmania guyanensis,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,58.0,73.647,65.849,8066,215.532,42.838,present
+GCA_025605225.1,Geotrichum bryndzae,Ascomycota,Dipodascomycetes,Dipodascales,Dipodascaceae,41.5,58.647,50.731,5176,53.129,111.306,not detected
+GCA_026210745.1,Exobasidium rhododendri,Basidiomycota,Exobasidiomycetes,Exobasidiales,Exobasidiaceae,50.0,55.721,45.192,6977,239.969,45.267,present
+GCA_026419775.2,Acrasis kona,Heterolobosea,Eutetramitea,Acrasida,Acrasidae,39.0,44.474,34.377,15868,259.035,50.042,present
+GCA_026770575.1,Pelagophyceae sp. CCMP2097,,Pelagophyceae,,,62.0,82.177,85.305,19385,225.49,40.675,present
+GCA_026770595.1,Ochromonadaceae sp. CCMP2298,,Synurophyceae,Ochromonadales,Ochromonadaceae,53.5,78.799,69.804,20115,249.588,59.656,present
+GCA_026770615.1,Pavlovales sp. CCMP2436,Haptophyta,Pavlovophyceae,Pavlovales,,55.0,80.558,77.938,26002,257.747,40.769,present
+GCA_027243975.1,Cryptosporidium canis,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,41.5,46.662,39.445,3762,0.0,0.0,not detected
+GCA_027557585.1,Saccharomyces uvarum,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,40.0,42.462,38.834,5580,0.0,24.975,not detected
+GCA_027923505.1,Mayamaea pseudoterrestris,Bacillariophyta,Bacillariophyceae,Sellaphorales,Sellaphoraceae,49.5,51.334,50.353,11307,0.0,18.561,"present in genome, not annotated"
+GCA_027972325.1,Paratrimastix pyriformis,Preaxostyla,,,Paratrimastigidae,61.0,73.794,77.958,10826,257.276,70.06,present
+GCA_028826165.1,Anaeramoeba ignava,,,,Anaeramoebidae,19.5,15.252,13.654,14759,17.992,0.0,ambiguous
+GCA_028892595.1,Anaeramoeba flamelloides,,,,Anaeramoebidae,24.0,25.984,29.265,29839,18.698,0.0,ambiguous
+GCA_029542765.1,Malassezia psittaci,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,49.5,45.93,45.467,4006,238.111,49.994,present
+GCA_029542805.1,Malassezia cuniculi,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,59.0,71.054,66.064,3872,0.0,0.0,not detected
+GCA_029542825.1,Malassezia sp. CBS 17886,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,66.5,78.567,83.552,4191,226.454,44.617,present
+GCA_029542845.1,Malassezia nana,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,58.0,60.337,67.14,3958,244.861,50.011,present
+GCA_029542865.1,Malassezia equina,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,58.0,62.528,67.91,3686,247.49,51.989,present
+GCA_029542885.1,Malassezia caprae,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,60.0,69.241,74.5,3561,246.943,49.105,present
+GCA_029542905.1,Malassezia arunalokei,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,55.5,57.649,61.623,3786,239.756,44.141,present
+GCA_029542945.1,Malassezia obtusa,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,63.0,81.279,85.19,3338,0.0,0.0,"present in genome, not annotated"
+GCA_029542965.1,Malassezia yamatoensis,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,49.5,45.169,45.965,4047,233.501,47.605,present
+GCA_029542985.1,Malassezia brasiliensis,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,63.0,74.823,80.074,3911,223.48,41.948,present
+GCA_029834535.1,Chrysophaeum taylorii,,Pelagophyceae,Pelagomonadales,Pelagomonadaceae,57.0,77.179,81.251,10674,255.108,47.824,present
+GCA_029953675.1,Rhodosorus marinus,Rhodophyta,Stylonematophyceae,Stylonematales,Stylonemataceae,49.0,57.515,49.729,8540,302.591,62.924,present
+GCA_030039215.1,Naganishia onofrii,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,50.5,54.791,49.444,6962,77.209,23.563,present
+GCA_030039245.1,Naganishia vaughanmartiniae,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,51.0,55.377,50.312,6621,250.031,57.875,present
+GCA_030039255.1,Naganishia friedmannii,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,51.0,55.73,51.239,7205,164.303,43.514,present
+GCA_030039265.1,Naganishia cerealis,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,49.0,51.197,47.567,9284,188.831,29.943,present
+GCA_030039275.1,Naganishia adeliensis,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,53.0,59.942,57.744,7686,167.108,43.122,present
+GCA_030247965.2,Lotmaria passim,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,54.0,77.203,72.199,8339,204.752,41.508,present
+GCA_030267505.1,Tetraparma gracilis,,Bolidophyceae,Parmales,Triparmaceae,66.0,94.348,90.525,15987,190.184,53.133,present
+GCA_030267625.1,Triparma retinervis,,Bolidophyceae,Parmales,Triparmaceae,53.5,79.052,67.657,13713,177.499,34.56,present
+GCA_030267745.1,Ambrosiozyma monospora,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,38.0,37.131,24.787,13436,0.0,21.722,not detected
+GCA_030267805.1,Triparma laevis f. longispina,,Bolidophyceae,Parmales,Triparmaceae,51.5,69.834,64.002,17316,193.359,47.152,present
+GCA_030267905.1,Triparma verrucosa,,Bolidophyceae,Parmales,Triparmaceae,52.0,73.854,64.715,14735,198.591,48.878,present
+GCA_030267945.1,Triparma strigata,,Bolidophyceae,Parmales,Triparmaceae,52.0,73.829,64.67,15257,198.881,48.828,present
+GCA_030267965.1,Triparma columacea,,Bolidophyceae,Parmales,Triparmaceae,51.0,73.165,59.874,14430,187.476,41.784,present
+GCA_030267985.1,Parmales sp. scaly parma,,Bolidophyceae,Parmales,,51.5,70.331,61.182,12273,170.718,44.676,present
+GCA_030295235.1,Fistulifera solaris,Bacillariophyta,Bacillariophyceae,Naviculales,Stauroneidaceae,46.0,43.55,49.051,21320,212.569,51.843,present
+GCA_030462655.1,Tilletia horrida,Basidiomycota,Exobasidiomycetes,Tilletiales,Tilletiaceae,60.0,78.392,74.612,7967,223.434,41.303,present
+GCA_030805415.1,Cutaneotrichosporon spelunceum,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,59.5,79.373,70.355,6722,244.632,51.481,present
+GCA_030849525.1,Babesia gibsoni,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,44.0,51.829,40.057,3543,62.247,161.03,not detected
+GCA_030864385.1,Cutaneotrichosporon sp. HIS471,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,58.0,78.504,68.732,7713,241.026,51.649,present
+GCA_030871285.1,Skeletonema marinoi,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.5,43.874,37.668,17265,214.597,62.008,present
+GCA_031326905.1,Papiliotrema laurentii,Basidiomycota,Tremellomycetes,Tremellales,Rhynchogastremaceae,56.0,67.212,62.34,7537,251.727,55.68,present
+GCA_031892065.1,Cryptosporidium sp. 43IA8,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,30.0,25.381,17.263,3914,0.0,0.0,not detected
+GCA_033064195.1,Blattamonas nauphoetae,Preaxostyla,,Oxymonadida,,45.0,51.593,43.305,25221,59.029,126.374,not detected
+GCA_033819875.2,Microbotryomycetes sp. JL221,Basidiomycota,Microbotryomycetes,,,49.5,50.895,41.237,7891,264.288,60.102,present
+GCA_033819885.2,Microbotryomycetes sp. JL201,Basidiomycota,Microbotryomycetes,,,54.5,62.92,56.478,8459,272.731,55.773,present
+GCA_035521475.1,Tremellales sp. Uapishka_1,Basidiomycota,Tremellomycetes,Tremellales,,55.0,61.822,62.608,6715,0.0,0.0,"present in genome, not annotated"
+GCA_035521515.1,Phenoliferia sp. Uapishka_3,Basidiomycota,Microbotryomycetes,Kriegeriales,Kriegeriaceae,52.5,62.766,51.615,9530,233.666,46.975,present
+GCA_036169595.1,Dictyostelium firmibasis,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,24.0,17.717,10.963,10564,291.666,61.928,present
+GCA_036287355.1,Kwoniella sp. CBS 6097,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,50.0,57.38,47.111,7955,247.251,56.143,present
+GCA_036426225.1,Cryptococcus maquisensis,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,53.5,60.799,58.756,7439,246.932,59.262,present
+GCA_036427605.1,Cryptococcus jaspeensis,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,58.0,75.481,71.301,8376,226.584,48.559,present
+GCA_036428585.1,Kwoniella sp. CBS 9459,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,52.0,62.273,52.835,7565,245.13,53.685,present
+GCA_036428645.1,Kwoniella sp. DSM 27419,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,57.0,68.7,62.084,6854,243.754,54.751,present
+GCA_036780745.1,Vairimorpha bombi,Microsporidia,,,Nosematidae,28.5,25.816,20.024,1870,0.0,0.0,not detected
+GCA_036810365.1,Kwoniella sp. B9012,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,45.0,42.506,36.342,8629,254.621,59.604,present
+GCA_036867785.1,Plasmodiophora brassicae,Endomyxa,Phytomyxea,Plasmodiophorida,Plasmodiophoridae,59.5,72.293,72.862,10490,292.981,54.595,present
+GCA_036939355.2,Thalassiosira profunda,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,58.0,71.496,74.66,13366,210.517,62.35,present
+GCA_036939675.2,Cyclostephanos invisitatus,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,49.5,58.005,61.776,12148,209.851,55.804,present
+GCA_036939695.2,Thalassiosira ordinaria,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,44.5,45.616,42.25,20169,147.053,56.928,present
+GCA_036939735.2,Discostella stelligera,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,46.5,47.094,47.258,11894,193.704,56.168,present
+GCA_036939755.2,Stephanodiscus triporus,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,50.0,59.681,62.892,11379,211.134,55.187,present
+GCA_036939775.2,Skeletonema grethae,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.0,43.483,37.81,11947,216.773,63.905,present
+GCA_036939795.2,Thalassiosira mediterranea,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,52.0,64.935,64.297,11736,213.258,58.827,present
+GCA_036939815.2,Cyclotella cryptica,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,41.5,45.599,45.568,14348,220.906,63.907,present
+GCA_036939835.2,Thalassiosira delicatula,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,46.5,56.665,58.181,5376,211.941,60.274,present
+GCA_036939855.2,Cyclotella choctawhatcheeana,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,43.0,41.374,38.331,14201,214.393,59.507,present
+GCA_036939875.2,Thalassiosira pacifica,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,44.0,48.974,48.213,21949,211.854,60.727,present
+GCA_036939895.2,Thalassiosira exigua,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,51.0,66.501,68.314,19058,232.346,57.631,present
+GCA_036939935.2,Cyclotella atomus,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.0,44.465,39.245,13528,220.782,60.378,present
+GCA_036939945.2,Thalassiosira sp. AJA248-18,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,46.0,45.141,46.275,13587,42.672,0.0,present
+GCA_036939975.2,Cyclostephanos tholiformis,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,46.5,57.467,61.107,11917,131.623,47.457,present
+GCA_036940005.2,Skeletonema menzelii,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.0,43.153,37.601,11264,214.988,61.594,present
+GCA_036940025.2,Conticribra weissflogii,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,39.0,46.627,48.746,14490,215.682,61.381,present
+GCA_036940045.2,Stephanocyclus meneghinianus,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,41.0,44.796,45.421,7782,218.57,59.645,present
+GCA_036940065.2,Cyclotella cf. meneghiniana,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,41.0,45.195,45.307,16132,210.412,52.105,present
+GCA_036940085.2,Discostella pseudostelligera,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,47.0,43.874,44.256,10085,213.999,59.103,present
+GCA_036940105.2,Skeletonema potamos,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,44.5,43.094,37.947,12151,217.115,62.982,present
+GCA_036940125.2,Mediolabrus comicus,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,44.0,40.758,34.126,11949,167.715,63.965,present
+GCA_037039495.1,Cryptosporidium xiaoi,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,30.5,28.243,20.226,3725,0.0,20.806,not detected
+GCA_037044635.1,Martiniozyma asiatica (nom. inval.),Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,34.0,23.076,18.515,5391,0.0,0.0,not detected
+GCA_037102705.1,Pichia kluyveri,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,28.5,13.964,8.257,5617,0.0,0.0,not detected
+GCA_037102755.1,Starmerella bacillaris,Ascomycota,Dipodascomycetes,Dipodascales,Trichomonascaceae,39.5,43.853,31.399,4342,0.0,0.0,not detected
+GCA_037102785.1,Maudiozyma humilis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,49.0,68.405,55.295,5839,0.0,22.527,not detected
+GCA_037356215.2,Thalassiosira gravida,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,41.5,51.579,54.224,12328,124.293,58.404,present
+GCA_037356255.2,Thalassiosira tumida,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,47.0,60.434,64.323,12338,211.085,58.988,present
+GCA_038497395.1,Lipomyces kononenkoae,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,47.5,51.488,49.303,7799,0.0,0.0,not detected
+GCA_038497405.1,Lipomyces starkeyi,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,47.0,52.117,48.985,7862,0.0,19.478,not detected
+GCA_038497515.1,Lipomyces orientalis,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,48.0,53.852,51.179,7763,0.0,0.0,not detected
+GCA_038497775.1,Dipodascopsis uninucleata,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,40.0,38.759,28.776,6018,0.0,0.0,not detected
+GCA_038497805.1,Lipomyces mesembrius,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,47.0,52.112,49.082,6757,0.0,19.897,not detected
+GCA_039096195.1,Blastocystis sp. BT1,,Bigyra,Opalinata,Blastocystidae,39.5,33.87,24.392,7529,253.1,78.561,present
+GCA_039096215.1,Blastocystis sp. NMH,,Bigyra,Opalinata,Blastocystidae,51.5,67.645,64.291,6711,261.791,78.425,present
+GCA_039096225.1,Blastocystis sp. Blastoise,,Bigyra,Opalinata,Blastocystidae,23.0,15.195,11.859,8557,255.733,71.82,present
+GCA_039096365.1,Blastocystis sp. JDR,,Bigyra,Opalinata,Blastocystidae,54.5,78.665,76.101,8023,250.731,67.201,present
+GCA_039096925.1,Blastocystis sp. DL,,Bigyra,Opalinata,Blastocystidae,51.5,67.77,64.397,6305,261.823,78.423,present
+GCA_039583845.1,Marteilia pararefringens,Endomyxa,Ascetosporea,Paramyxida,Marteiliidae,31.0,37.117,36.262,5649,0.0,0.0,not detected
+GCA_039657295.1,Cryptosporidium meleagridis,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,31.0,27.152,19.197,3919,0.0,21.841,not detected
+GCA_040256855.1,Hanseniaspora menglaensis,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,30.5,29.042,17.992,4366,0.0,0.0,not detected
+GCA_040285745.1,Barthelona sp. PCE,,,,,40.5,44.092,30.4,5064,77.826,135.109,not detected
+GCA_040285805.1,Eukaryota sp. TZLM3-RCL,,,,,36.0,29.286,23.326,9180,71.868,127.569,not detected
+GCA_040285825.1,Eukaryota sp. TZLM1-RC,,,,,36.0,31.235,27.865,14738,77.627,123.248,not detected
+GCA_040285855.1,Eukaryota sp. GEM-RC1,,,,,37.0,34.697,25.752,14264,80.916,132.387,not detected
+GCA_040357525.1,Bonamia ostreae,Endomyxa,Ascetosporea,Haplosporida,Haplosporidiidae,33.0,40.62,47.901,5698,0.0,0.0,not detected
+GCA_040357535.1,Paramarteilia canceri,Endomyxa,Ascetosporea,Paramyxida,Marteiliidae,24.0,26.665,20.208,4900,0.0,0.0,not detected
+GCA_040357565.2,Cercozoa sp. M6MM,Cercozoa,,,,53.5,70.56,64.979,9984,0.0,18.902,not detected
+GCA_040363505.1,Leishmania utingensis,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,73.178,65.5,8016,215.754,42.834,present
+GCA_040363515.1,Leishmania shawi,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,73.052,65.28,7992,215.532,42.838,present
+GCA_040363635.1,Leishmania naiffi,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,72.886,65.013,7970,216.514,43.514,present
+GCA_040363675.1,Leishmania lindenbergi,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,73.246,65.477,8054,215.206,42.754,present
+GCA_041296205.1,Prymnesium parvum,Haptophyta,,Prymnesiales,Prymnesiaceae,57.5,77.909,75.17,24907,229.73,66.958,present
+GCA_041937235.1,Willaertia magna,Heterolobosea,Eutetramitea,Acrasida,Naegleriidae,25.0,16.207,11.371,17400,261.59,71.994,present
+GCA_046255035.1,Bacillariaceae sp.,Bacillariophyta,Bacillariophyceae,Bacillariales,Bacillariaceae,48.5,50.589,47.617,10868,0.0,0.0,not detected
+GCA_046255225.1,Prymnesium sp.,Haptophyta,,Prymnesiales,Prymnesiaceae,53.5,71.752,65.019,15075,220.177,64.5,present
+GCA_047372845.1,Tetrahymena malaccensis,Ciliophora,Oligohymenophorea,Hymenostomatida,Tetrahymenidae,22.5,27.554,16.13,23114,37.997,60.843,not detected
+GCA_047372865.1,Tetrahymena utriculariae,Ciliophora,Oligohymenophorea,Hymenostomatida,Tetrahymenidae,23.0,28.28,17.02,22866,0.0,20.362,not detected
+GCA_049996435.1,Nucleospora cyclopteri,Microsporidia,,,Enterocytozoonidae,26.5,29.518,24.564,2636,0.0,0.0,not detected
+GCA_050403025.1,Rhodosporidiobolus poonsookiae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,64.5,87.776,83.39,9311,277.98,68.647,present
+GCA_050403085.1,Rhodotorula araucariae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,66.0,85.274,83.232,7479,269.933,57.027,present
+GCA_050403285.1,Sporobolomyces blumeae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,62.0,82.486,75.152,7165,266.868,50.917,present
+GCA_050403305.1,Sporobolomyces carnicolor,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,58.0,73.511,67.112,7213,267.495,55.938,present
+GCA_050403385.1,Sporobolomyces pararoseus,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,47.5,53.413,32.422,7915,272.873,63.29,present
+GCA_050403425.1,Sporobolomyces phaffii,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,60.0,76.622,71.694,7248,265.173,56.777,present
+GCA_050403445.1,Sporobolomyces roseus,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,49.0,55.889,39.058,9064,280.97,58.928,present
+GCA_050403465.1,Sporobolomyces ruberrimus,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,54.0,65.772,50.82,7441,271.92,58.52,present
+GCA_050403525.1,Sporobolomyces salmonicolor,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,61.5,81.364,75.942,6989,261.253,53.004,present
+GCA_050947605.1,Hanseniaspora guilliermondii,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,31.0,34.95,21.85,4148,0.0,0.0,not detected
+GCA_050947625.1,Hanseniaspora opuntiae,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,35.0,44.865,28.636,4159,0.0,0.0,not detected
+GCA_050947655.1,Hanseniaspora osmophila,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,37.5,40.941,35.651,4601,0.0,30.564,not detected
+GCA_050947685.1,Hanseniaspora vineae,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,37.5,40.569,34.439,4631,0.0,31.911,not detected
+GCA_050947715.1,Hanseniaspora uvarum,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,32.0,32.786,19.383,4004,0.0,0.0,not detected
+GCA_051047955.1,Cystobasidiomycetes sp. EMM_F5,Basidiomycota,Cystobasidiomycetes,,,51.5,56.109,50.369,6580,257.212,60.853,present
+GCA_051169045.1,Cryptosporidium serpentis,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,28.5,19.876,13.792,3945,0.0,28.27,not detected
+GCA_051356775.1,Meredithblackwellia eburnea MCA 4105,Basidiomycota,Microbotryomycetes,Kriegeriales,Kriegeriaceae,51.0,64.526,50.495,11134,276.375,55.584,present
+GCA_051400955.1,Epithemia clementina (nom. ined.),Bacillariophyta,Bacillariophyceae,Surirellales,Surirellaceae,44.5,43.576,49.212,26505,225.251,62.056,present
+GCA_051530125.1,Dujonia zeylanoides,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,56.0,74.471,76.048,4979,22.955,25.427,not detected
+GCA_051557425.1,Cryptotrichosporon argae,Basidiomycota,Tremellomycetes,Trichosporonales,Tetragoniomycetaceae,64.5,82.994,84.473,7058,251.979,57.696,present
+GCA_051599415.1,Savitreella phatthalungensis,Ascomycota,Taphrinomycetes,Taphrinales,,53.5,64.792,54.22,6023,227.46,25.451,present
+GCA_051620835.1,Entamoeba marina,Evosea,,Mastigamoebida,Endamoebidae,25.5,14.464,9.341,11570,182.072,62.915,present
+GCA_051622145.2,Nannochloropsis oceanica,,Eustigmatophyceae,Eustigmatales,Monodopsidaceae,54.5,21.805,14.426,161,,,not detected
+GCA_051805495.1,Rhodotorula sphaerocarpa,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,63.5,81.135,79.742,6267,263.646,52.295,present
+GCA_051805505.1,Rhodotorula kratochvilovae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,67.5,91.629,88.575,8255,271.845,56.835,present
+GCA_051805555.1,Rhodosporidiobolus nylandii,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,63.5,85.794,79.383,9040,275.103,59.338,present
+GCA_051911505.1,Eimeria stiedae,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,53.5,63.876,53.813,6893,83.788,24.827,present
+GCA_051911515.1,Eimeria flavescens,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,53.5,65.316,56.971,7905,40.206,0.0,present
+GCA_051911535.1,Eimeria intestinalis,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,51.5,61.648,51.285,8450,94.329,29.737,present
+GCA_051911575.1,Eimeria magna,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,51.5,60.398,50.585,7909,129.905,19.724,present
+GCA_051911595.1,Eimeria media,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,50.0,61.385,49.969,7672,81.292,22.038,present
+GCA_051911615.1,Phenoliferia psychrophenolica,Basidiomycota,Microbotryomycetes,Kriegeriales,Kriegeriaceae,59.5,82.754,73.998,11523,248.062,41.165,present
+GCA_051944055.2,Trichosporon ovoides,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,60.5,83.836,72.847,12960,226.136,55.684,present
+GCA_052422275.1,Tilletia maclaganii,Basidiomycota,Exobasidiomycetes,Tilletiales,Tilletiaceae,58.0,72.703,67.629,9992,224.443,48.449,present
+GCA_052575965.1,Gurleya vavrai,Microsporidia,,,Gurleyidae,22.0,20.449,20.525,3537,0.0,0.0,not detected
+GCA_052575995.1,Conglomerata obtusa,Microsporidia,,,,25.5,21.521,21.814,4231,32.076,99.054,not detected
+GCA_052576015.1,Binucleata daphniae,Microsporidia,,,,29.0,29.757,18.508,2847,0.0,30.181,not detected
+GCA_052576065.1,Glugoides intestinalis,Microsporidia,,,Glugeidae,34.0,34.005,25.713,2331,43.591,125.494,not detected
+GCA_052696405.1,Microbotryomycetes sp. NB124-2,Basidiomycota,Microbotryomycetes,,,55.5,70.954,57.354,7828,273.436,55.463,present
+GCA_053455385.1,Paramecium bursaria,Ciliophora,Oligohymenophorea,Peniculida,Parameciidae,27.0,23.956,17.529,21220,24.126,0.0,ambiguous
+GCA_054601695.1,Amorphochlora amoebiformis,Cercozoa,Chlorarachniophyceae,,,27.0,54.323,50.368,20548,282.123,70.69,present
+GCA_054643315.1,Blastocystis sp. subtype 1,,Bigyra,Opalinata,Blastocystidae,54.5,75.08,73.798,6604,253.759,69.063,present
+GCA_054859025.1,Dictyostelium dimigraforme,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,22.5,14.716,11.149,12300,287.964,70.261,present
+GCA_054859235.2,Dictyostelium cf. discoideum,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,22.0,14.32,8.781,12506,295.663,69.634,present
+GCA_054859325.2,Dictyostelium citrinum,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,22.5,15.21,10.141,10878,313.966,62.495,present
+GCA_054907475.1,Thecaphora frezii,Basidiomycota,Ustilaginomycetes,Urocystidales,Glomosporiaceae,58.0,78.027,77.97,7011,229.439,44.946,present
+GCA_055048815.1,Chaetoceros neogracilis,Bacillariophyta,Thalassiosirophyceae,Chaetocerotales,Chaetocerotaceae,41.5,35.194,34.489,15829,221.544,53.002,present
+GCA_055755495.1,Holtermanniella festucosa,Basidiomycota,Tremellomycetes,Holtermanniales,,55.0,65.446,55.632,7097,248.274,58.003,present
+GCA_056153265.1,Microsporidia sp. MB,Microsporidia,,,,31.0,34.415,21.948,2294,0.0,19.224,not detected
+GCA_056278765.1,Cryptosporidium proliferans,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,28.5,20.214,13.723,4117,0.0,26.191,not detected
+GCA_056632875.1,Kwoniella ovata,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,42.5,36.632,29.175,8578,232.951,55.275,present
+GCA_056632915.1,Kwoniella fici,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,55.5,69.437,62.213,7080,248.761,57.188,present
+GCA_056632975.1,Cryptococcus cederbergensis,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,51.0,56.131,51.762,6255,236.587,43.106,present
+GCA_057128035.1,Kockovaella fuzhouensis,Basidiomycota,Tremellomycetes,Tremellales,Cuniculitremaceae,54.0,61.529,54.138,8593,255.009,58.597,present
+GCA_057816405.1,Halocafeteria seosinensis,,Bigyra,Bicosoecida,,47.0,46.69,44.674,11365,283.4,63.161,present
+GCA_058130045.1,Trypanosoma grosi,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,47.0,49.956,50.451,9696,235.119,54.21,present
+GCA_058224915.1,Erythrobasidium hasegawianum,Basidiomycota,Cystobasidiomycetes,Erythrobasidiales,Erythrobasidiaceae,50.5,55.769,46.542,9521,278.154,71.503,present
+GCA_058224935.1,Heterogastridium pycnidioideum,Basidiomycota,Microbotryomycetes,Heterogastridiales,Heterogastridiaceae,43.5,41.474,37.588,7658,0.0,28.097,not detected
+GCA_058224975.1,Naohidea sebacea,Basidiomycota,Cystobasidiomycetes,Naohideales,Naohideaceae,49.5,54.372,48.811,10411,228.174,63.403,present
+GCA_058775505.1,Rhodotorula mucilaginosa,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,60.5,76.532,73.823,7290,267.206,55.916,present
+GCA_059609475.1,Dictyostelium giganteum,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,22.5,8.933,5.084,12893,284.75,57.929,present
+GCA_059699025.1,Fistulifera saprophila,Bacillariophyta,Bacillariophyceae,Naviculales,Stauroneidaceae,47.0,45.623,48.606,12952,207.232,44.638,present
+GCA_059731245.1,Skeletonema tropicum,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.0,43.397,37.545,16609,213.904,62.797,present
+GCA_059731275.1,Skeletonema subsalsum,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.5,43.645,38.448,16617,220.068,62.031,present
+GCA_059731305.1,Skeletonema pseudocostatum,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.0,43.438,37.438,14529,218.82,64.316,present
+GCA_059731365.1,Skeletonema japonicum,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.0,43.012,37.543,15579,212.647,64.531,present
+GCA_059731395.1,Skeletonema grevillei,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,44.0,42.146,35.624,14938,216.86,59.279,present
+GCA_059731515.1,Skeletonema dohrnii,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.5,44.13,37.833,16800,216.595,62.796,present
+GCA_059731545.1,Skeletonema costatum,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.5,44.063,38.717,18630,219.053,61.383,present
+GCA_059731665.1,Skeletonema ardens,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,45.5,44.106,37.462,15456,205.999,62.798,present
+GCA_060697425.1,Blastocystis sp. HerGr,,Bigyra,Opalinata,Blastocystidae,21.5,12.26,7.61,8034,251.556,70.221,present
+GCA_060697475.1,Blastocystis sp. RusS,,Bigyra,Opalinata,Blastocystidae,22.0,11.064,7.988,7777,257.446,71.015,present
+GCA_061234795.1,Rozella sp. PSC023,Rozellomycota,,,,40.0,26.092,31.972,7703,295.628,69.921,present
+GCA_062050975.1,Rhodotorula babjevae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,68.5,94.579,89.621,7636,267.859,50.322,present
+GCA_062050976.1,Rhodotorula dairenensis,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,62.0,78.773,76.234,6982,259.038,52.822,present
+GCA_062063604.1,Leishmania lainsoni,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,72.49,64.333,7885,214.646,41.798,present
+GCA_062063606.1,Leishmania sp. MHOM/BR/2010/SMD,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,72.984,65.116,7945,215.976,43.417,present
+GCA_062066447.1,Dictyostelium intermedium,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,24.0,17.323,11.798,11293,294.713,61.08,present
+GCA_062072162.1,Leishmania sp. MHOM/BR/2011/S85,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,73.102,65.317,8018,215.532,42.838,present
+GCA_062072163.1,Leishmania sp. MHOM/BR/2002/NMT-RBO004,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,72.4,64.252,7924,215.885,41.798,present
+GCA_062090885.1,Rhodotorula glutinis,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,67.5,93.656,89.099,7609,263.555,55.311,present
+GCA_062090887.1,Rhodosporidiobolus azoricus,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,59.0,76.441,68.59,7761,272.662,59.955,present
+GCA_062090888.1,Rhodosporidiobolus lusitaniae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,60.0,83.379,73.715,8801,267.157,58.972,present
+GCA_062090889.1,Rhodosporidiobolus microsporus,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,63.5,87.664,82.618,9377,279.855,62.92,present
+GCA_062090890.1,Rhodosporidiobolus odoratus,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,57.0,70.416,61.776,8160,272.3,61.393,present
+GCA_062090891.1,Rhodosporidiobolus ruineniae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,64.0,89.054,82.84,9068,273.512,65.991,present
+GCA_062090892.1,Sporobolomyces johnsonii,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,62.0,84.089,78.013,7416,261.982,52.861,present
+GCA_062120606.1,Trypanosoma carassii,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,45.0,52.329,54.269,11366,240.287,66.707,present
+GCA_900000165.1,Ceraceosorus bombacis,Basidiomycota,Exobasidiomycetes,Ceraceosorales,Ceraceosoraceae,55.5,63.042,55.396,8022,247.315,43.625,present
+GCA_900002365.1,Sporisorium scitamineum,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,55.5,67.604,60.643,6702,255.784,40.716,present
+GCA_900006135.1,Debaryomyces tyrocola,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,36.0,34.127,29.665,6747,0.0,0.0,not detected
+GCA_900007795.1,Blastobotrys adeninivorans,Ascomycota,Dipodascomycetes,Dipodascales,Trichomonascaceae,48.0,54.498,41.67,6136,0.0,0.0,not detected
+GCA_900069035.1,Chromera velia,,,,Chromeraceae,49.0,63.596,54.979,29094,223.508,48.58,present
+GCA_900074715.1,Lachancea meyersii CBS 8951,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,45.5,53.403,47.463,4998,0.0,23.368,not detected
+GCA_900074725.1,Lachancea dasiensis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,45.0,49.01,45.344,5096,0.0,0.0,not detected
+GCA_900074735.1,Lachancea sp. 'fantastica',Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,44.5,50.039,44.964,5059,0.0,22.025,not detected
+GCA_900074745.1,Lachancea mirantina,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,45.0,48.258,47.104,5056,0.0,18.268,not detected
+GCA_900074755.1,Lachancea nothofagi CBS 11611,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,43.5,48.551,42.907,5154,0.0,0.0,not detected
+GCA_900074765.1,Lachancea fermentati,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,42.5,44.964,39.583,5233,0.0,24.581,not detected
+GCA_900080155.1,Ustilago bromivora,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,52.5,62.849,49.236,7227,247.202,42.906,present
+GCA_900090025.2,Plasmodium ovale,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,29.5,29.542,30.92,6228,204.619,60.786,present
+GCA_900095565.1,Plasmodium chabaudi adami,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,23.5,17.172,18.202,5378,215.078,65.649,present
+GCA_900095595.1,Plasmodium praefalciparum (nom. ined.),Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,19.5,14.653,16.939,5888,203.347,63.904,present
+GCA_900096595.1,Microbotryum intermedium,Basidiomycota,Microbotryomycetes,Microbotryales,Microbotryaceae,55.5,66.078,63.903,8142,272.316,59.039,present
+GCA_900097035.1,Plasmodium blacklocki (nom. inval.),Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,18.5,13.886,15.238,5097,206.489,64.118,present
+GCA_900100905.1,Microbotryum saponariae,Basidiomycota,Microbotryomycetes,Microbotryales,Microbotryaceae,56.5,66.782,64.838,10729,272.486,60.037,present
+GCA_900106125.1,Sungouiella intermedia,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,43.5,53.591,40.426,6050,0.0,20.018,not detected
+GCA_900120095.1,Microbotryum silenes-dioicae,Basidiomycota,Microbotryomycetes,Microbotryales,Microbotryaceae,56.0,65.376,63.171,13241,251.31,58.073,present
+GCA_900162805.1,Zygosaccharomyces bailii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,42.5,44.294,40.448,5141,0.0,0.0,not detected
+GCA_900180425.1,Maudiozyma saulgeensis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,32.5,24.598,19.141,5329,0.0,21.894,not detected
+GCA_900208305.1,Melanopsichium pennsylvanicum,Basidiomycota,Ustilaginomycetes,Ustilaginales,,50.5,59.556,50.575,6868,255.782,42.757,present
+GCA_900240055.1,Plasmodium billcollinsi,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,18.5,13.368,14.318,5090,202.358,62.28,present
+GCA_900242695.1,Ustilago sp. UG-2017b,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,52.5,63.136,49.397,7633,247.09,42.951,present
+GCA_900242705.1,Ustilago sp. UG-2017a,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,52.0,63.326,48.982,8872,246.428,42.896,present
+GCA_900323505.1,Ustilago trichophora,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,53.5,64.855,54.761,13201,251.464,35.675,present
+GCA_900660285.1,Brettanomyces naardenensis,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,44.5,46.814,38.425,5179,0.0,23.338,not detected
+GCA_900660405.1,Pseudo-nitzschia multistriata,Bacillariophyta,Bacillariophyceae,Bacillariales,Bacillariaceae,46.5,57.623,59.273,12039,148.325,44.185,present
+GCA_902459845.2,Hepatocystis sp. ex Piliocolobus tephrosceles,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,22.0,16.059,15.78,5341,206.946,60.859,present
+GCA_903995115.1,Angomonas deanei,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,50.0,65.067,69.787,10365,135.644,53.192,present
+GCA_904855205.1,Cyphobasidiales sp. Tagirdzhanova-0007,Basidiomycota,Cystobasidiomycetes,Cyphobasidiales,,50.5,54.195,51.539,6095,235.79,46.076,present
+GCA_904859935.1,Tremellales sp. Tagirdzhanova-0007,Basidiomycota,Tremellomycetes,Tremellales,,52.0,53.967,53.674,6038,246.563,54.175,present
+GCA_918797485.2,Pelagomonas calceolata,,Pelagophyceae,Pelagomonadales,Pelagomonadaceae,63.5,73.693,80.955,17641,240.749,43.766,present
+GCA_933822405.4,Cylindrotheca closterium,Bacillariophyta,Bacillariophyceae,Bacillariales,Bacillariaceae,45.5,46.389,42.474,24585,214.176,63.103,present
+GCA_933962305.2,Maudiozyma bulderi,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,33.0,26.857,19.745,5582,0.0,19.103,not detected
+GCA_935541525.1,Dujonia railenensis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,39.0,42.406,30.363,5948,17.886,25.359,not detected
+GCA_943733655.1,Yamadazyma jaroonii,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,34.0,24.675,21.646,5820,0.0,0.0,not detected
+GCA_946863485.1,Moneuplotes crassus,Ciliophora,Spirotrichea,Euplotida,Euplotidae,37.0,41.316,29.216,29110,18.679,21.626,not detected
+GCA_947670415.1,Insectozyma verbasci,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,28.0,11.33,9.252,5313,0.0,0.0,not detected
+GCA_963924405.1,[Candida] anglica,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,38.5,34.356,29.197,5999,0.0,20.712,not detected
+GCA_964200195.2,Phaeothamnion confervicola,,Phaeothamniophyceae,Phaeothamniales,Phaeothamniaceae,61.5,72.605,79.28,26923,221.209,52.307,present
+GCA_964200215.2,Heterosigma akashiwo,,Raphidophyceae,Chattonellales,Chattonellaceae,47.0,62.783,60.194,15452,,,not detected
+GCA_964200225.2,Schizocladia ischiensis,,Schizocladiophyceae,Schizocladiales,Schizocladiaceae,57.0,79.846,76.15,21272,227.161,70.354,present
+GCA_964200425.2,Chrysoparadoxa australica,,,,,52.0,59.458,53.479,18677,310.478,63.433,present
+GCA_964212155.1,Sarcocystis calchasi,Apicomplexa,Conoidasida,Eucoccidiorida,Sarcocystidae,51.5,57.586,47.576,9716,236.104,60.348,present
+GCA_964249495.1,Spironucleus barkhanus,Fornicata,,Diplomonadida,Hexamitidae,31.0,35.567,28.595,20301,64.449,123.405,not detected
+GCA_964275045.1,Monosporozyma unispora,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,32.5,22.763,21.404,5562,0.0,0.0,not detected
+GCA_964275055.1,Monosporozyma servazzii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,34.5,28.435,26.698,5439,0.0,23.237,not detected
+GCA_965286845.1,Diutina catenulata,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,53.5,72.29,69.737,6198,0.0,22.71,not detected
+GCA_965603825.1,Blepharisma stoltei,Ciliophora,Heterotrichea,Heterotrichida,Blepharismidae,33.5,31.077,26.958,25704,0.0,0.0,not detected
+GCA_965637345.1,Haemoproteus majoris,Apicomplexa,Aconoidasida,Haemosporida,Haemoproteidae,28.0,23.822,25.465,5501,212.389,68.575,present
+GCA_965637955.1,Zygosaccharomyces bisporus,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,44.0,48.297,45.12,5032,0.0,18.297,not detected
+GCA_976943325.1,Jaminaea angkorensis CBS 10918,Basidiomycota,Exobasidiomycetes,Microstromatales,,60.5,76.471,64.621,8281,232.38,41.176,present
+GCA_976943335.1,Parajaminaea phylloscopi,Basidiomycota,Exobasidiomycetes,Microstromatales,,61.0,72.965,64.242,6613,241.209,45.008,present
+GCA_976943345.1,Jaminaea pallidilutea,Basidiomycota,Exobasidiomycetes,Microstromatales,,55.5,66.726,52.156,6334,253.865,39.42,present
+GCA_976943355.1,Sympodiomycopsis kandeliae,Basidiomycota,Exobasidiomycetes,Microstromatales,,50.0,51.712,41.309,7074,246.367,49.748,present
+GCA_977966515.1,Bodo sp.,Euglenozoa,Kinetoplastea,Eubodonida,Bodonidae,55.0,64.467,58.392,10832,207.575,48.29,present
+GCA_982375215.1,Trypanosoma vivax Y486,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,54.0,60.243,55.083,14454,244.937,64.09,present
+GCA_987538045.1,Insectozyma corydali,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,34.5,30.978,25.862,5028,0.0,0.0,not detected
+GCF_000002415.2,Plasmodium vivax,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,42.5,54.889,61.032,5392,209.707,65.995,present
+GCF_000002435.2,Giardia duodenalis,Fornicata,,Diplomonadida,Hexamitidae,49.5,55.698,47.538,4965,54.711,108.097,not detected
+GCF_000002515.2,Kluyveromyces lactis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,39.0,39.441,30.774,5085,0.0,21.781,not detected
+GCF_000002725.2,Leishmania major strain Friedlin,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,59.5,76.822,70.963,8316,217.25,48.691,present
+GCF_000002765.6,Plasmodium falciparum 3D7,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,19.5,14.374,16.86,5356,202.104,63.828,present
+GCF_000002845.2,Leishmania braziliensis MHOM/BR/75/M2904,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,58.0,73.323,65.723,8160,215.754,42.834,present
+GCF_000002865.3,Monosiga brevicollis MX1,,Choanoflagellata,Craspedida,Salpingoecidae,55.0,59.928,63.208,9202,247.309,53.509,present
+GCF_000002875.2,Leishmania infantum JPCM5,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,59.5,76.735,70.949,8150,216.091,48.763,present
+GCF_000002945.2,Schizosaccharomyces pombe,Ascomycota,Schizosaccharomycetes,Schizosaccharomycetales,Schizosaccharomycetaceae,36.0,32.512,28.403,5136,259.45,62.95,present
+GCF_000003225.4,Theileria annulata,Apicomplexa,Aconoidasida,Piroplasmida,Theileriidae,32.5,35.606,26.774,3795,0.0,19.988,not detected
+GCF_000004155.1,Schizosaccharomyces cryophilus OY26,Ascomycota,Schizosaccharomycetes,Schizosaccharomycetales,Schizosaccharomycetaceae,37.5,34.662,30.103,5180,251.316,60.831,present
+GCF_000004695.1,Dictyostelium discoideum AX4,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,22.5,14.788,8.932,13315,294.819,69.765,present
+GCF_000004825.1,Heterostelium album PN500,Evosea,Eumycetozoa,Acytosteliales,Acytosteliaceae,32.0,36.785,23.948,12367,234.428,44.902,present
+GCF_000004985.1,Naegleria gruberi,Heterolobosea,Eutetramitea,Acrasida,Naegleriidae,33.0,28.521,17.09,15711,242.055,55.176,present
+GCF_000006335.3,Candida tropicalis MYA-3404,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,33.0,23.381,18.57,6254,0.0,0.0,not detected
+GCF_000006355.2,Plasmodium knowlesi strain H,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,38.5,44.12,45.578,5325,209.947,61.339,present
+GCF_000006405.1,Perkinsus marinus ATCC 50983,Perkinsozoa,,Perkinsida,Perkinsidae,47.5,54.758,46.339,23654,0.0,27.043,not detected
+GCF_000006425.1,Cryptosporidium hominis TU502,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,31.0,26.954,18.208,3885,0.0,0.0,not detected
+GCF_000006445.2,Debaryomyces hansenii CBS767,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,36.5,34.476,29.705,6286,0.0,0.0,not detected
+GCF_000006515.1,Cryptosporidium muris RN66,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,28.5,20.111,13.477,3929,0.0,26.305,not detected
+GCF_000006565.2,Toxoplasma gondii ME49,Apicomplexa,Conoidasida,Eucoccidiorida,Sarcocystidae,52.5,63.027,56.687,8318,244.959,64.658,present
+GCF_000026365.1,Zygosaccharomyces rouxii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,39.0,35.571,28.414,4991,0.0,22.588,not detected
+GCF_000026945.1,Candida dubliniensis CD36,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,33.0,24.449,23.712,5859,0.0,0.0,not detected
+GCF_000027005.1,Komagataella phaffii GS115,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,41.0,42.536,33.229,5040,20.134,0.0,ambiguous
+GCF_000091025.4,Eremothecium gossypii ATCC 10895,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,52.0,61.99,61.401,4776,0.0,18.495,not detected
+GCF_000091225.2,Encephalitozoon cuniculi GB-M1,Microsporidia,,,Unikaryonidae,47.5,59.445,50.491,2122,0.0,26.307,not detected
+GCF_000142805.1,Lachancea thermotolerans CBS 6340,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,47.5,57.205,48.991,5092,0.0,0.0,not detected
+GCF_000142905.1,Thecamonas trahens ATCC 50062,,,Apusomonadida,Apusomonadidae,64.0,77.213,77.318,10598,275.474,55.644,present
+GCF_000146045.2,Saccharomyces cerevisiae S288C,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,38.5,37.957,33.579,6021,0.0,26.412,not detected
+GCF_000146465.1,Encephalitozoon intestinalis ATCC 50506,Microsporidia,,,Unikaryonidae,41.5,47.572,38.513,1938,0.0,23.976,not detected
+GCF_000149245.1,Cryptococcus neoformans H99,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.0,51.174,45.578,7826,250.826,58.761,present
+GCF_000149385.1,Cryptococcus deneoformans B-3501A,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.5,52.269,46.208,6578,219.523,51.623,present
+GCF_000149405.2,Thalassiosira pseudonana CCMP1335,Bacillariophyta,Thalassiosirophyceae,Thalassiosirales,Thalassiosiraceae,47.0,50.562,39.654,11673,203.102,68.581,present
+GCF_000149425.1,Meyerozyma guilliermondii ATCC 6260,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,44.0,46.918,41.397,5920,0.0,0.0,not detected
+GCF_000149845.2,Schizosaccharomyces japonicus yFS275,Ascomycota,Schizosaccharomycetes,Schizosaccharomycetales,Schizosaccharomycetaceae,44.0,46.374,38.488,4878,233.144,55.919,present
+GCF_000150035.1,Vanderwaltozyma polyspora DSM 70294,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,33.0,27.849,19.904,5362,0.0,29.129,not detected
+GCF_000150505.1,Schizosaccharomyces octosporus yFS286,Ascomycota,Schizosaccharomycetes,Schizosaccharomycetales,Schizosaccharomycetaceae,37.5,35.004,29.99,4986,253.014,60.049,present
+GCF_000150955.2,Phaeodactylum tricornutum CCAP 1055/1,Bacillariophyta,Bacillariophyceae,Surirellales,Neidiaceae,49.0,50.24,52.994,10408,217.738,58.01,present
+GCF_000151315.2,Capsaspora owczarzaki ATCC 30864,,Filasterea,Ministeriida,Capsasporidae,54.0,68.719,63.935,8792,261.884,51.237,present
+GCF_000151665.1,Blastocystis hominis,,Bigyra,Opalinata,Blastocystidae,45.0,58.138,59.282,6020,255.954,76.997,present
+GCF_000165345.1,Cryptosporidium parvum Iowa II,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,30.0,25.481,17.346,3805,0.0,0.0,not detected
+GCF_000165365.1,Theileria parva strain Muguga,Apicomplexa,Aconoidasida,Piroplasmida,Theileriidae,34.0,40.201,32.062,4046,0.0,20.145,not detected
+GCF_000165395.2,Babesia bovis T2Bo,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,41.5,45.937,35.133,3977,0.0,35.526,not detected
+GCF_000181695.2,Malassezia globosa CBS 7966,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,52.0,52.01,51.292,4278,230.29,36.418,present
+GCF_000182765.1,Lodderomyces parapsilosis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,38.5,36.865,30.307,5830,0.0,0.0,not detected
+GCF_000182965.3,Candida albicans SC5314,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,33.5,24.851,23.645,6030,0.0,0.0,not detected
+GCF_000185945.1,Cryptococcus gattii WM276,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.0,51.351,45.1,6565,149.266,19.407,present
+GCF_000186865.1,Aureococcus anophagefferens,,Pelagophyceae,Pelagomonadales,Pelagomonadaceae,69.5,89.968,92.383,11520,232.168,44.984,present
+GCF_000187245.1,Ogataea parapolymorpha DL-1,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,48.0,58.445,54.343,5325,18.534,20.245,not detected
+GCF_000188695.1,Salpingoeca rosetta,,Choanoflagellata,Craspedida,Salpingoecidae,56.0,74.843,66.975,11725,270.225,63.849,present
+GCF_000189635.1,Tetrahymena thermophila SB210,Ciliophora,Oligohymenophorea,Hymenostomatida,Tetrahymenidae,22.5,26.985,15.678,26996,0.0,22.502,not detected
+GCF_000190715.1,Dictyostelium purpureum,Evosea,Eumycetozoa,Dictyosteliales,Dictyosteliaceae,24.5,22.653,13.807,12395,289.255,75.557,present
+GCF_000192795.1,Vavraia culicis subsp. floridensis,Microsporidia,,,Pleistophoridae,39.5,48.165,45.82,2773,0.0,0.0,not detected
+GCF_000203815.1,Cavenderia fasciculata,Evosea,Eumycetozoa,Acytosteliales,Cavenderiaceae,34.0,30.638,22.701,12135,271.48,53.359,present
+GCF_000208865.1,Neospora caninum,Apicomplexa,Conoidasida,Eucoccidiorida,Sarcocystidae,55.0,65.689,62.366,6934,236.464,65.529,present
+GCF_000208925.1,Entamoeba histolytica HM-1:IMSS,Evosea,,Mastigamoebida,Endamoebidae,24.5,13.283,6.941,8151,188.51,63.477,present
+GCF_000209065.1,Trypanosoma cruzi,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,51.5,51.712,55.057,19607,234.966,57.903,present
+GCF_000209125.1,Entamoeba dispar SAW760,Evosea,,Mastigamoebida,Endamoebidae,24.0,13.518,7.471,8811,186.602,61.348,present
+GCF_000209165.1,Scheffersomyces stipitis CBS 6054,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,41.0,48.906,35.432,5814,0.0,24.802,not detected
+GCF_000210295.1,Trypanosoma brucei gambiense DAL972,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,47.0,50.772,48.285,9822,242.09,53.235,present
+GCF_000220395.1,Ichthyophthirius multifiliis,Ciliophora,Oligohymenophorea,Hymenostomatida,,16.0,15.599,14.081,8056,30.589,69.805,not detected
+GCF_000223485.1,Spathaspora passalidarum NRRL Y-27907,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,37.5,34.948,29.756,5978,20.438,19.867,ambiguous
+GCF_000223845.1,Gregarina niphandrodes,Apicomplexa,Conoidasida,Eugregarinorida,Gregarinidae,54.0,59.028,57.551,6375,,,not detected
+GCF_000227115.2,Naumovozyma dairenensis CBS 421,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,34.0,25.031,23.251,5546,0.0,22.815,not detected
+GCF_000227135.1,Leishmania donovani,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,59.5,76.39,70.64,8014,215.698,47.868,present
+GCF_000231115.1,Vittaforma corneae ATCC 50505,Microsporidia,,,Nosematidae,36.5,40.808,33.371,2239,0.0,0.0,not detected
+GCF_000234665.1,Leishmania mexicana MHOM/GT/2001/U1103,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,60.0,76.499,70.309,8147,213.396,45.758,present
+GCF_000235365.1,Eremothecium cymbalariae DBVPG#7215,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,40.5,38.025,35.777,4432,36.962,99.948,not detected
+GCF_000236905.1,Tetrapisispora phaffii CBS 4417,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,33.5,29.085,22.833,5252,0.0,27.689,not detected
+GCF_000237345.1,Naumovozyma castellii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,37.0,31.285,28.672,5589,0.0,26.515,not detected
+GCF_000240725.1,Microchloropsis gaditana,,Eustigmatophyceae,Eustigmatales,Monodopsidaceae,54.5,63.462,66.489,3461,,,not detected
+GCF_000243375.1,Torulaspora delbrueckii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,42.0,44.112,35.362,4970,0.0,20.294,not detected
+GCF_000250985.1,Nematocida parisii ERTm1,Microsporidia,,,,34.5,40.21,32.267,2661,,,not detected
+GCF_000257125.1,Entamoeba nuttalli P19,Evosea,,Mastigamoebida,Endamoebidae,25.0,13.196,7.205,6187,188.514,63.473,present
+GCF_000271645.1,Tremella mesenterica DSM 1558,Basidiomycota,Tremellomycetes,Tremellales,Tremellaceae,46.5,41.026,38.766,8291,150.932,48.803,present
+GCF_000277815.2,Encephalitozoon hellem ATCC 50504,Microsporidia,,,Unikaryonidae,43.5,52.597,42.732,1928,0.0,0.0,not detected
+GCF_000280035.1,Encephalitozoon romaleae SJ-2008,Microsporidia,,,Unikaryonidae,40.5,44.34,35.45,1831,0.0,19.909,not detected
+GCF_000293215.1,Trichosporon asahii var. asahii CBS 2479,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,59.5,80.296,69.637,8311,177.756,26.43,present
+GCF_000304475.1,Kazachstania africana CBS 2517,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,36.5,32.317,26.753,5375,0.0,22.807,not detected
+GCF_000313135.1,Acanthamoeba castellanii str. Neff,Discosea,,Longamoebia,Acanthamoebidae,58.5,83.132,80.254,14969,287.987,79.431,present
+GCF_000313485.1,Hansenula ciferrii,Ascomycota,Saccharomycetes,Phaffomycetales,Wickerhamomycetaceae,30.5,14.709,10.832,6702,0.0,0.0,not detected
+GCF_000315625.1,Guillardia theta CCMP2712,,Cryptophyceae,Pyrenomonadales,Geminigeraceae,53.0,69.097,56.992,24822,167.519,53.927,present
+GCF_000315875.1,Lodderomyces orthopsilosis Co 90-125,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,37.5,34.39,27.768,5678,0.0,0.0,not detected
+GCF_000315915.1,Henningerozyma blattae CBS 6284,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,31.5,23.244,21.739,5388,0.0,23.072,not detected
+GCF_000320785.1,Rhodotorula toruloides NP11,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,62.0,82.4,72.848,8140,273.537,58.043,present
+GCF_000321355.1,Plasmodium cynomolgi strain B,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,40.5,47.137,50.96,5716,213.204,65.019,present
+GCF_000328475.2,Mycosarcoma maydis,Basidiomycota,Ustilaginomycetes,Ustilaginales,,54.0,63.785,56.661,6780,253.122,41.166,present
+GCF_000330505.1,Entamoeba invadens IP1,Evosea,,Mastigamoebida,Endamoebidae,30.0,41.078,36.422,11997,182.551,60.758,present
+GCF_000342415.1,Theileria equi strain WA,Apicomplexa,Aconoidasida,Piroplasmida,Theileriidae,39.5,38.361,30.088,5327,0.0,32.845,not detected
+GCF_000348985.1,Huiozyma naganishii CBS 8797,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,46.0,55.929,50.955,5319,0.0,24.661,not detected
+GCF_000349005.2,Pneumocystis murina B123,Ascomycota,Pneumocystomycetes,Pneumocystales,Pneumocystaceae,27.0,14.654,16.351,3623,267.421,51.958,present
+GCF_000388065.1,Fonticula alba,,,Rotosphaerida,Fonticulaceae,68.0,75.372,84.84,6309,224.112,21.864,present
+GCF_000403515.1,Pseudozyma hubeiensis SY62,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,56.5,69.651,61.205,7472,245.926,48.755,present
+GCF_000417875.1,Pseudozyma flocculosa PF-1,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,65.5,84.725,82.756,6877,229.496,45.004,present
+GCF_000497045.1,Kalmanozyma brasiliensis GHG001,Basidiomycota,Ustilaginomycetes,Ustilaginales,,58.0,73.647,66.296,6421,256.917,38.871,present
+GCF_000497125.1,Spironucleus salmonicida,Fornicata,,Diplomonadida,Hexamitidae,34.0,37.178,37.203,8667,59.27,115.983,not detected
+GCF_000499385.1,Eimeria necatrix,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,51.0,62.166,53.326,8609,29.913,0.0,ambiguous
+GCF_000499425.1,Eimeria acervulina,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,48.5,55.678,44.419,6867,77.045,0.0,present
+GCF_000499545.2,Eimeria tenella,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,51.5,61.811,52.896,8596,34.597,0.0,ambiguous
+GCF_000499605.1,Eimeria maxima,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,46.5,52.32,40.485,6057,33.108,0.0,ambiguous
+GCF_000499745.2,Eimeria mitis,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,47.5,57.873,44.857,10073,32.662,0.0,ambiguous
+GCF_000507465.2,Kwoniella mangroviensis CBS 8507,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,45.0,42.448,36.451,8516,254.232,61.628,present
+GCF_000512565.2,Kwoniella dejecticola CBS 10117,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.5,50.823,46.348,8632,250.321,56.131,present
+GCF_000512585.2,Kwoniella bestiolae CBS 10118,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,47.5,50.024,43.478,9111,254.563,58.23,present
+GCF_000512605.2,Kwoniella pini CBS 10737,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,40.5,31.969,27.011,7809,246.101,55.08,present
+GCF_000524495.1,Plasmodium inui San Antonio 1,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,42.0,50.632,53.983,5832,199.472,60.4,present
+GCF_000576695.1,Kuraishia capsulata CBS 1993,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,45.5,52.799,43.872,5988,0.0,20.437,not detected
+GCF_000691245.1,Trypanosoma grayi,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,54.0,64.082,59.515,10583,244.068,62.799,present
+GCF_000691945.2,Babesia microti strain RI,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,36.5,37.068,37.922,3601,0.0,0.0,not detected
+GCF_000711695.1,Tilletiaria anomala UBC 951,Basidiomycota,Exobasidiomycetes,Georgefischeriales,Tilletiariaceae,56.0,66.169,61.919,6805,224.854,35.646,present
+GCF_000738915.1,Nematocida ausubeli,Microsporidia,,,,38.5,49.912,35.782,2430,,,not detected
+GCF_000740895.1,Theileria orientalis strain Shintoku,Apicomplexa,Aconoidasida,Piroplasmida,Theileriidae,41.5,61.741,50.826,4002,0.0,24.796,not detected
+GCF_000743755.1,Blastocystis sp. subtype 4,,Bigyra,Opalinata,Blastocystidae,39.5,34.482,25.858,5707,240.606,77.498,present
+GCF_000747765.1,Moesziomyces antarcticus,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,61.0,76.408,73.47,6764,99.242,0.0,present
+GCF_000755165.1,Leishmania panamensis,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.5,73.161,65.389,7748,215.532,42.838,present
+GCF_000760515.2,Mitosporidium daphniae,Microsporidia,,,,43.0,39.84,45.979,3291,0.0,0.0,not detected
+GCF_000787575.1,Acytostelium subglobosum LB1,Evosea,Eumycetozoa,Acytosteliales,Acytosteliaceae,44.0,62.728,44.266,12686,0.0,18.876,not detected
+GCF_000803265.1,Ordospora colligata OC4,Microsporidia,,,Ordosporidae,38.5,40.069,28.967,1820,0.0,0.0,not detected
+GCF_000835755.1,Cryptococcus tetragattii IND107,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.0,51.309,45.246,6646,254.529,55.717,present
+GCF_000836335.1,Cryptococcus bacillisporus CA1280,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.0,51.365,45.472,6694,254.956,54.71,present
+GCF_000938715.1,Lachancea lanzarotensis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,44.5,48.617,43.619,5055,0.0,21.863,not detected
+GCF_000956335.1,Plasmodium fragile,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,41.5,46.628,48.948,5671,207.414,64.463,present
+GCF_000981445.1,Babesia bigemina,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,50.5,62.4,59.485,5079,0.0,28.019,not detected
+GCF_000988165.1,Vairimorpha ceranae,Microsporidia,,,Nosematidae,25.5,19.118,19.006,3209,0.0,0.0,not detected
+GCF_001186125.1,Sphaeroforma arctica JP610,,Ichthyosporea,Ichthyophonida,,42.0,56.063,51.552,18730,109.483,20.169,present
+GCF_001278385.1,Malassezia pachydermatis,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,55.0,58.042,60.492,4202,236.768,44.693,present
+GCF_001293395.1,Leptomonas pyrrhocoris,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,56.5,77.322,74.362,13893,204.336,42.577,present
+GCF_001298625.1,Saccharomyces eubayanus,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,40.0,41.899,38.053,5379,0.0,24.967,not detected
+GCF_001329695.1,Rhodotorula graminis WP1,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,68.0,92.855,88.132,7225,264.066,52.718,present
+GCF_001417885.1,Kluyveromyces marxianus DMKU3-1042,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,40.0,45.154,34.62,4952,0.0,22.758,not detected
+GCF_001447935.2,Debaryomyces fabryi,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,35.5,33.616,26.99,6025,0.0,20.39,not detected
+GCF_001457755.1,Trypanosoma equiperdum,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,46.0,51.731,48.632,7663,241.601,52.899,present
+GCF_001477535.1,Pneumocystis jirovecii RU7,Ascomycota,Pneumocystomycetes,Pneumocystales,Pneumocystaceae,28.5,17.497,18.779,3761,269.967,53.145,present
+GCF_001477545.1,Pneumocystis carinii B80,Ascomycota,Pneumocystomycetes,Pneumocystales,Pneumocystaceae,28.0,15.178,17.076,3646,267.278,53.093,present
+GCF_001548555.1,Eremothecium sinecaudum,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,40.0,40.68,33.438,4528,0.0,20.93,not detected
+GCF_001601855.1,Plasmodium reichenowi,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,18.5,13.93,15.928,5279,203.753,64.428,present
+GCF_001602025.1,Plasmodium gaboni,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,18.0,13.058,13.593,5354,201.951,62.257,present
+GCF_001640025.1,Sugiyamaella lignohabitans,Ascomycota,Dipodascomycetes,Dipodascales,Trichomonascaceae,45.0,42.683,34.049,5128,0.0,22.191,not detected
+GCF_001642395.1,Nematocida displodere,Microsporidia,,,,49.0,63.852,56.577,2278,,,not detected
+GCF_001643675.1,Monocercomonoides exilis,Preaxostyla,,Oxymonadida,Polymastigidae,37.0,39.237,34.211,18146,59.706,129.129,not detected
+GCF_001661235.1,Pichia membranifaciens NRRL Y-2026,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,45.0,52.995,46.601,5542,0.0,0.0,not detected
+GCF_001661255.1,Hansenula anomala,Ascomycota,Saccharomycetes,Phaffomycetales,Wickerhamomycetaceae,34.5,23.847,16.614,6417,0.0,0.0,not detected
+GCF_001661335.1,Babjeviella inositovora NRRL Y-12698,Ascomycota,Pichiomycetes,Serinales,,48.0,65.256,62.87,6398,0.0,25.053,not detected
+GCF_001661345.1,Ascoidea rubescens DSM 1968,Ascomycota,Saccharomycetes,Ascoideales,Ascoideaceae,33.0,29.935,26.341,6787,0.0,27.98,not detected
+GCF_001661395.1,Hyphopichia burtonii NRRL Y-1933,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,35.0,26.413,25.242,5996,0.0,0.0,not detected
+GCF_001661405.1,Williopsis jadinii,Ascomycota,Saccharomycetes,Phaffomycetales,Wickerhamomycetaceae,44.5,53.406,36.416,6032,0.0,0.0,not detected
+GCF_001661415.1,Suhomyces tanzawaensis NRRL Y-17324,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,45.5,57.237,48.201,5885,0.0,23.808,not detected
+GCF_001664035.1,Metschnikowia bicuspidata var. bicuspidata NRRL YB-4993,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,48.0,61.219,62.152,5801,0.0,18.801,not detected
+GCF_001664045.1,Ogataea polymorpha,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,48.0,58.644,54.139,5155,0.0,21.212,not detected
+GCF_001680005.1,Plasmodium coatneyi,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,39.5,48.008,50.029,5516,210.612,62.23,present
+GCF_001720155.1,Cryptococcus wingfieldii CBS 7118,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,53.5,61.135,58.0,8094,235.807,54.068,present
+GCF_001720195.1,Cryptococcus depauperatus CBS 7841,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,45.0,42.559,38.933,6341,234.829,48.863,present
+GCF_001720205.1,Cryptococcus amylolentus CBS 6039,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,53.5,61.041,57.71,10306,245.859,58.932,present
+GCF_001761485.1,Yarrowia lipolytica,Ascomycota,Dipodascomycetes,Dipodascales,,49.0,66.496,51.317,7918,0.0,0.0,not detected
+GCF_001839685.1,Tritrichomonas foetus,Parabasalia,,Tritrichomonadida,Tritrichomonadidae,31.0,25.124,21.622,25030,77.944,136.323,not detected
+GCF_001865345.1,Cryptosporidium ubiquitum,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,31.0,27.563,19.255,3766,0.0,18.957,not detected
+GCF_001865355.1,Cryptosporidium andersoni,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,28.5,20.277,13.688,3876,0.0,27.065,not detected
+GCF_002079055.1,Saccharomyces paradoxus,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,38.5,38.381,34.586,5542,0.0,26.447,not detected
+GCF_002087225.1,Trypanosoma theileri,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,40.0,31.948,31.63,11312,251.141,67.512,present
+GCF_002095265.1,Babesia sp. Xinjiang,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,44.0,47.458,37.643,3066,0.0,24.295,not detected
+GCF_002102565.1,Kockovaella imperatae,Basidiomycota,Tremellomycetes,Tremellales,Cuniculitremaceae,52.0,55.053,49.266,7392,248.477,58.536,present
+GCF_002105105.1,Protomyces lactucae-debilis,Ascomycota,Taphrinomycetes,Taphrinales,Protomycetaceae,51.0,53.416,48.185,6722,261.561,40.407,present
+GCF_002157705.1,Plasmodium gonderi,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,27.0,27.489,26.434,5916,212.73,66.482,present
+GCF_002251995.1,Wickerhamiella sorbophila,Ascomycota,Dipodascomycetes,Dipodascales,Trichomonascaceae,48.5,55.033,48.55,4740,0.0,24.596,not detected
+GCF_002563875.1,Besnoitia besnoiti,Apicomplexa,Conoidasida,Eucoccidiorida,Sarcocystidae,57.0,69.071,66.599,8220,250.771,69.038,present
+GCF_002600585.1,Cystoisospora suis,Apicomplexa,Conoidasida,Eucoccidiorida,Sarcocystidae,49.5,47.705,43.379,11452,208.643,63.923,present
+GCF_002897235.1,Babesia ovata,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,49.5,58.183,54.369,5031,0.0,29.405,not detected
+GCF_002926055.2,Candidozyma haemuli,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,45.5,54.641,40.26,5249,0.0,21.688,not detected
+GCF_002926085.2,Candidozyma duobushaemuli,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,47.0,60.742,47.541,5173,0.0,25.433,not detected
+GCF_002954075.1,Cryptococcus deuterogattii R265,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.0,51.135,44.766,6408,252.589,56.022,present
+GCF_002999335.1,Cyclospora cayetanensis,Apicomplexa,Conoidasida,Eucoccidiorida,Eimeriidae,52.0,58.081,51.649,5793,154.434,28.208,present
+GCF_003013715.1,Candidozyma auris,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,45.5,55.359,44.647,5327,0.0,24.044,not detected
+GCF_003013735.1,Candidozyma pseudohaemuli,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,47.0,61.521,48.275,5134,0.0,24.274,not detected
+GCF_003054445.1,Pichia kudriavzevii,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,38.5,36.644,31.672,5139,0.0,0.0,not detected
+GCF_003144115.1,Tilletiopsis washingtonensis,Basidiomycota,Exobasidiomycetes,Entylomatales,,67.5,85.319,82.632,7007,247.472,44.091,present
+GCF_003144135.1,Microstroma glucosiphilum,Basidiomycota,Exobasidiomycetes,Microstromatales,Microstromataceae,56.5,66.02,53.625,6681,235.066,40.435,present
+GCF_003144195.1,Ceraceosorus guamensis,Basidiomycota,Exobasidiomycetes,Ceraceosorales,Ceraceosoraceae,56.0,63.478,55.934,7822,246.475,44.704,present
+GCF_003144205.1,Meira miltonrushii,Basidiomycota,Exobasidiomycetes,Exobasidiales,Brachybasidiaceae,43.0,37.462,29.357,7444,239.768,43.388,present
+GCF_003144245.1,Jaminaea rosea,Basidiomycota,Exobasidiomycetes,Microstromatales,,59.5,72.093,61.831,6858,251.488,44.964,present
+GCF_003144295.1,Acaromyces ingoldii,Basidiomycota,Exobasidiomycetes,Exobasidiales,Cryptobasidiaceae,57.5,71.237,67.057,8026,231.191,44.995,present
+GCF_003290485.1,Malassezia restricta,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,56.0,56.758,60.82,4406,242.187,47.014,present
+GCF_003324165.1,Naegleria lovaniensis,Heterolobosea,Eutetramitea,Acrasida,Naegleriidae,37.0,31.728,26.285,14755,246.207,64.917,present
+GCF_003719475.1,Trypanosoma rangeli,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,52.0,56.568,57.353,10104,234.673,57.593,present
+GCF_003719485.1,Trypanosoma conorhini,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,57.0,66.391,69.069,10148,236.194,58.453,present
+GCF_003942205.1,Apiotrichum porosum,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,59.0,78.941,69.209,9143,254.613,65.699,present
+GCF_004936735.1,Cryptosporidium sp. chipmunk genotype I,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,32.0,30.182,21.101,3783,0.0,0.0,not detected
+GCF_005498985.1,Sporisorium graminicola,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,56.5,70.663,64.442,6591,250.521,41.888,present
+GCF_008065305.1,Cutaneotrichosporon oleaginosum,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,60.5,79.038,72.465,7911,241.04,50.387,present
+GCF_008403515.1,Naegleria fowleri,Heterolobosea,Eutetramitea,Acrasida,Naegleriidae,37.0,32.058,26.521,13816,243.489,65.509,present
+GCF_008629635.2,Kwoniella shandongensis,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,50.0,55.136,44.939,7347,241.663,46.161,present
+GCF_008704595.1,Diutina rugosa,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,49.5,60.432,62.799,5815,20.486,24.863,not detected
+GCF_009768925.1,Cryptosporidium bovis,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,30.5,28.709,21.024,3722,0.0,20.73,not detected
+GCF_009792415.1,Cryptosporidium ryanae,Apicomplexa,Conoidasida,Eucoccidiorida,Cryptosporidiidae,33.0,34.127,25.736,3709,0.0,20.716,not detected
+GCF_010111755.1,Nakaseomyces glabratus,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,39.0,42.902,32.731,5258,0.0,18.469,not detected
+GCF_011074865.1,Brettanomyces nanus,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,41.5,43.128,35.138,4711,0.0,19.794,not detected
+GCF_011074885.1,Brettanomyces bruxellensis,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,40.0,44.562,39.041,5243,0.0,20.634,not detected
+GCF_013402915.1,Zygotorulaspora mrakii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,40.0,37.787,33.661,5038,0.0,20.167,not detected
+GCF_014133895.1,Torulaspora globosa,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,46.0,51.032,46.929,4930,0.0,19.988,not detected
+GCF_014636115.1,Clavispora lusitaniae,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,44.5,51.963,46.992,5485,0.0,0.0,not detected
+GCF_017655625.1,Lodderomyces metapsilosis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,38.0,36.157,27.588,5726,0.0,0.0,not detected
+GCF_017916305.1,Leishmania enriettii,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,59.5,73.961,68.215,8353,215.041,45.122,present
+GCF_017916325.1,Leishmania martiniquensis,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,60.0,73.937,68.604,7967,212.885,44.793,present
+GCF_017916335.1,Leishmania orientalis,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,59.5,74.052,68.661,8158,214.065,44.78,present
+GCF_017918215.1,Leishmania sp. Ghana 2012 LV757,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,59.5,73.967,68.57,8119,214.117,45.107,present
+GCF_017918225.1,Leishmania sp. Namibia,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,59.5,74.281,68.923,8266,212.412,43.762,present
+GCF_017918235.1,Porcisia hertigi,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,56.0,68.885,62.779,7891,215.467,47.943,present
+GCF_019049425.1,Lizanozyma spartinae,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,38.5,34.077,30.016,5045,0.0,19.211,not detected
+GCF_019202705.1,Hemisphaericaspora subhashii,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,34.5,22.035,23.51,6146,0.0,20.6,not detected
+GCF_019207285.1,Ogataea haglerorum,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,49.5,61.288,57.111,5407,0.0,22.815,not detected
+GCF_019207475.1,Ogataea angusta,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,49.5,61.829,57.68,5441,18.706,21.448,not detected
+GCF_019968955.1,Porospora cf. gigantea A,Apicomplexa,Conoidasida,Eugregarinorida,Porosporidae,54.5,67.633,56.782,8886,0.0,35.085,not detected
+GCF_019968985.1,Porospora cf. gigantea B,Apicomplexa,Conoidasida,Eugregarinorida,Porosporidae,54.5,67.526,56.6,8998,0.0,37.392,not detected
+GCF_020186115.1,Histomonas meleagridis,Parabasalia,,Tritrichomonadida,Dientamoebidae,28.5,28.798,22.348,11119,60.327,156.48,not detected
+GCF_020536065.1,Ogataea philodendri,Ascomycota,Pichiomycetes,Pichiales,Pichiaceae,47.5,60.156,51.976,7457,0.0,0.0,not detected
+GCF_020623625.1,Saccharomycodes ludwigii,Ascomycota,Saccharomycetes,Saccharomycodales,Saccharomycodaceae,31.0,25.398,25.515,5026,0.0,20.346,not detected
+GCF_020906515.1,Vanrija pseudolonga,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,62.0,83.514,75.059,10002,249.771,50.058,present
+GCF_021052385.1,Filobasidium floriforme,Basidiomycota,Tremellomycetes,Filobasidiales,Filobasidiaceae,53.0,61.736,58.144,8301,249.486,58.193,present
+GCF_021653875.1,Nematocida major,Microsporidia,,,,49.0,67.674,59.729,2415,27.166,21.372,ambiguous
+GCF_021821965.1,Ordospora pajunii,Microsporidia,,,Ordosporidae,43.0,46.726,39.636,1826,0.0,0.0,not detected
+GCF_022059095.1,Trypanosoma melophagium,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,41.0,34.274,34.152,10044,247.984,70.545,present
+GCF_023343755.2,Lodderomyces oxycetoniae,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,38.0,35.179,30.135,4895,0.0,22.339,not detected
+GCF_023973825.1,Plasmodium brasilianum,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,25.0,24.552,25.006,5755,199.373,59.551,present
+GCF_024244095.1,Nematocida homosporus,Microsporidia,,,,41.0,41.171,40.464,2542,29.038,31.023,not detected
+GCF_024244105.1,Nematocida minor,Microsporidia,,,,41.5,57.396,43.298,2523,0.0,20.662,not detected
+GCF_024610245.1,Lodderomyces pseudojiufengensis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,28.0,12.095,10.665,5808,0.0,0.0,not detected
+GCF_024610255.1,Lodderomyces jiufengensis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,27.0,12.575,9.631,5671,0.0,0.0,not detected
+GCF_024610275.1,Lodderomyces theae,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,40.5,42.558,34.927,5385,0.0,0.0,not detected
+GCF_024628925.1,Lodderomyces margitis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,38.5,38.915,32.99,5488,0.0,0.0,not detected
+GCF_024862765.1,Babesia caballi,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,53.5,67.866,65.641,5867,0.0,27.639,not detected
+GCF_025882075.1,Dioszegia hungarica,Basidiomycota,Tremellomycetes,Tremellales,Bulleribasidiaceae,57.0,67.334,66.215,8234,246.121,55.602,present
+GCF_027921745.1,Schizosaccharomyces osmophilus,Ascomycota,Schizosaccharomycetes,Schizosaccharomycetales,Schizosaccharomycetaceae,38.5,35.933,31.635,5098,258.997,59.375,present
+GCF_028658345.1,Babesia duncani,Apicomplexa,Aconoidasida,Piroplasmida,Babesiidae,37.5,33.562,33.045,4165,0.0,22.915,not detected
+GCF_029203305.1,Yamadazyma tenuis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,43.0,48.452,45.076,5226,0.0,20.554,not detected
+GCF_029532465.1,Lipomyces tetrasporus,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,48.0,54.033,51.327,8004,0.0,25.358,not detected
+GCF_029542785.1,Malassezia japonica,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,62.5,75.705,82.053,4315,114.0,25.638,present
+GCF_029542925.1,Malassezia vespertilionis,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,56.5,60.271,66.792,3964,238.572,51.238,present
+GCF_030384665.1,Lodderomyces elongisporus,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,37.0,39.629,31.141,5630,0.0,0.0,not detected
+GCF_030864355.1,Cutaneotrichosporon cavernicola,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,58.5,78.618,69.217,7753,237.489,51.653,present
+GCF_035610405.1,Australozyma saopauloensis,Ascomycota,Pichiomycetes,Serinales,Metschnikowiaceae,44.5,53.188,43.704,4994,0.0,20.534,not detected
+GCF_035658355.1,Kwoniella shivajii,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,43.5,37.807,30.464,7879,253.39,59.222,present
+GCF_036370985.1,Arxiozyma heterogenica,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,30.5,23.884,20.892,5205,0.0,19.483,not detected
+GCF_036417295.1,Cryptococcus decagattii,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,48.0,50.925,45.021,6557,255.813,57.614,present
+GCF_036426115.1,Kwoniella botswanensis,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,45.0,42.503,36.325,8614,256.434,60.137,present
+GCF_036630325.1,Vairimorpha necatrix,Microsporidia,,,Nosematidae,28.5,24.097,26.322,3161,0.0,0.0,not detected
+GCF_036810415.1,Kwoniella dendrophila CBS 6074,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,38.5,26.629,20.318,8023,258.487,59.159,present
+GCF_036810445.1,Kwoniella europaea PYCC6329,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,44.5,42.16,35.991,8575,256.135,60.521,present
+GCF_036850825.1,Scheffersomyces amazonensis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,32.0,17.0,14.931,6070,0.0,23.708,not detected
+GCF_036884675.1,Scheffersomyces coipomensis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,31.5,17.278,17.245,6180,0.0,21.596,not detected
+GCF_036884685.1,Scheffersomyces xylosifermentans,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,40.0,48.258,32.445,6180,0.0,24.023,not detected
+GCF_037102585.1,Saccharomycopsis crataegensis,Ascomycota,Saccharomycetes,Ascoideales,Saccharomycopsidaceae,37.5,36.001,37.158,6419,0.0,0.0,not detected
+GCF_037950935.1,Myxozyma melibiosi,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,51.5,65.62,63.565,6299,0.0,0.0,not detected
+GCF_038497645.1,Lipomyces chichibuensis,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,46.5,51.177,48.122,6544,0.0,0.0,not detected
+GCF_038497685.1,Kockiozyma suomiensis,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,44.5,45.407,41.684,6129,0.0,0.0,not detected
+GCF_038497785.1,Limtongia smithiae,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,54.0,64.383,61.86,6067,0.0,24.522,not detected
+GCF_038497795.1,Lipomyces arxii,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,44.0,47.994,42.001,5729,0.0,0.0,not detected
+GCF_038497815.1,[Lipomyces] oligophaga,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,44.0,39.597,38.796,5780,0.0,0.0,not detected
+GCF_038497905.1,Lipomyces japonicus,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,42.0,41.194,44.487,5842,0.0,0.0,not detected
+GCF_038497915.1,Lipomyces doorenjongii,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,47.0,51.914,48.74,7319,0.0,19.108,not detected
+GCF_038497935.1,Neoaidaea tothii,Ascomycota,Lipomycetes,Lipomycetales,Lipomycetaceae,65.5,86.188,86.88,5620,0.0,0.0,not detected
+GCF_039105145.1,Kwoniella newhampshirensis,Basidiomycota,Tremellomycetes,Tremellales,Cryptococcaceae,51.0,55.072,47.68,7145,223.486,50.878,present
+GCF_039999085.1,Cystobasidium minutum MCA 4210,Basidiomycota,Cystobasidiomycetes,Cystobasidiales,Cystobasidiaceae,50.0,56.882,46.117,7806,287.57,71.923,present
+GCF_041260175.1,Vanrija albida,Basidiomycota,Tremellomycetes,Trichosporonales,Trichosporonaceae,64.0,86.14,79.417,9031,243.207,55.755,present
+GCF_045282275.1,Nakaseomyces bracarensis,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,37.0,40.743,30.52,5179,0.0,0.0,not detected
+GCF_050403185.1,Rhodotorula pacifica,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,59.5,74.081,68.293,7404,268.531,56.809,present
+GCF_050403205.1,Rhodotorula paludigena,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,64.0,85.467,80.776,7750,268.348,52.221,present
+GCF_050403365.1,Sporobolomyces koalae,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,55.0,65.076,58.462,6591,288.961,56.231,present
+GCF_050403485.1,Sporobolomyces salmoneus,Basidiomycota,Microbotryomycetes,Sporidiobolales,Sporidiobolaceae,51.0,56.627,45.046,7657,263.558,56.428,present
+GCF_051309035.1,Mrakia frigida,Basidiomycota,Tremellomycetes,Cystofilobasidiales,Mrakiaceae,54.5,74.952,50.332,9512,273.244,59.803,present
+GCF_900002375.2,Plasmodium berghei ANKA,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,22.0,15.765,17.242,4943,217.003,64.23,present
+GCF_900002385.2,Plasmodium yoelii,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,21.5,14.624,16.822,6039,216.509,66.48,present
+GCF_900005765.1,Plasmodium relictum,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,18.5,15.027,12.515,5133,204.049,65.152,present
+GCF_900005855.1,Plasmodium gallinaceum,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,18.0,13.655,11.381,5280,208.287,63.063,present
+GCF_900007245.1,Priceomyces carsonii,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,37.0,35.163,28.934,6179,0.0,21.049,not detected
+GCF_900090045.1,Plasmodium malariae,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,24.5,24.447,24.928,5927,199.373,59.551,present
+GCF_900097015.1,Plasmodium adleri (nom. inval.),Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,18.5,13.161,13.742,5321,195.998,63.916,present
+GCF_900149145.1,Malassezia sympodialis ATCC 42132,Basidiomycota,Malasseziomycetes,Malasseziales,Malasseziaceae,59.0,63.7,68.294,4502,241.916,47.35,present
+GCF_900519145.1,Ustilago hordei,Basidiomycota,Ustilaginomycetes,Ustilaginales,Ustilaginaceae,51.0,62.613,48.609,7449,244.823,43.309,present
+GCF_900681995.1,Plasmodium vinckei vinckei,Apicomplexa,Aconoidasida,Haemosporida,Plasmodiidae,23.0,16.159,16.894,5050,220.459,68.819,present
+GCF_902498895.1,Magnusiomyces paraingens,Ascomycota,Dipodascomycetes,Dipodascales,Dipodascaceae,37.0,40.884,33.979,6475,0.0,21.526,not detected
+GCF_903064755.1,Maudiozyma barnettii,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,33.5,27.999,22.399,5267,0.0,22.424,not detected
+GCF_947241705.1,Saccharomyces mikatae IFO 1815,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,38.0,37.235,32.699,5573,0.0,23.006,not detected
+GCF_947243775.1,Saccharomyces kudriavzevii IFO 1802,Ascomycota,Saccharomycetes,Saccharomycetales,Saccharomycetaceae,40.0,40.434,37.909,5603,0.0,23.526,not detected
+GCF_963989305.1,Lodderomyces beijingensis,Ascomycota,Pichiomycetes,Serinales,Debaryomycetaceae,45.5,55.651,54.772,6143,0.0,0.0,not detected
+GCF_965637985.1,Blastobotrys vanleenenianus,Ascomycota,Dipodascomycetes,Dipodascales,Trichomonascaceae,49.5,64.31,56.058,6305,0.0,0.0,not detected

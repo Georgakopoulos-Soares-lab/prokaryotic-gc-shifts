@@ -1,0 +1,5 @@
+strain,AT>GC,GC>AT,AT>TA,GC>TA,AT>CG,GC>CG,total,equilibrium_GC_pct,ci95_low,ci95_high
+Wild type,50,86,19,31,43,17,246,45.077,38.314,51.82
+mutT removed,3,3,1,2,2224,1,2234,99.783,99.57,99.956
+mutY removed,9,16,1,443,12,4,485,4.511,2.737,6.504
+mutM and mutY removed,8,16,4,4223,10,21,4282,0.437,0.245,0.646

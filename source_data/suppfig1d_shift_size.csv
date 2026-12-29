@@ -1,0 +1,9 @@
+GC_change_points,direction,genome_pairs,lacks_mutY,uniquely_has_mutY,share_with_expected_change,ci95_low,ci95_high
+10-12.5,GC-losing,81,9,1,0.11111,0.05957,0.19787
+10-12.5,GC-gaining,58,2,9,0.15517,0.08384,0.26934
+12.5-15,GC-losing,68,8,1,0.11765,0.06083,0.21535
+12.5-15,GC-gaining,42,0,8,0.19048,0.09982,0.33301
+15-20,GC-losing,102,20,2,0.19608,0.13067,0.28355
+15-20,GC-gaining,54,0,15,0.27778,0.17617,0.4089
+20 or more,GC-losing,76,24,3,0.31579,0.22231,0.427
+20 or more,GC-gaining,26,0,8,0.30769,0.16501,0.49988

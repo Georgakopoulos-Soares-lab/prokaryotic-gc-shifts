@@ -1,0 +1,25 @@
+subset,direction,genome_pairs,lacks_mutY,uniquely_has_mutY,share_in_expected_direction,ci95_low,ci95_high,sign_test_p
+All shifts,GC-losing,327,61,7,0.897059,0.802421,0.949234,0.0
+All shifts,GC-gaining,180,2,40,0.952381,0.842101,0.986842,0.0
+First set,GC-losing,233,42,6,0.875,0.752995,0.941429,0.0
+First set,GC-gaining,116,0,28,1.0,0.879357,1.0,0.0
+Replication set,GC-losing,94,19,1,0.95,0.763869,0.991119,4e-05
+Replication set,GC-gaining,64,2,12,0.857143,0.600586,0.959906,0.012939
+Similar genome size (0.8-1.25x),GC-losing,133,14,2,0.875,0.639772,0.965023,0.004181
+Similar genome size (0.8-1.25x),GC-gaining,94,1,22,0.956522,0.790088,0.992283,6e-06
+Same terminal oxidases,GC-losing,211,35,5,0.875,0.738879,0.945405,1e-06
+Same terminal oxidases,GC-gaining,127,0,33,1.0,0.89573,1.0,0.0
+Same five oxygen-related genes,GC-losing,117,16,3,0.842105,0.624345,0.944795,0.004425
+Same five oxygen-related genes,GC-gaining,69,0,15,1.0,0.796117,1.0,6.1e-05
+"Genomes at least 99% complete, at most 1% contaminated",GC-losing,97,19,1,0.95,0.763869,0.991119,4e-05
+"Genomes at least 99% complete, at most 1% contaminated",GC-gaining,56,0,11,1.0,0.741167,1.0,0.000977
+Complete or chromosome-level assemblies,GC-losing,36,9,0,1.0,0.700855,1.0,0.003906
+Complete or chromosome-level assemblies,GC-gaining,16,1,2,0.666667,0.20766,0.938508,1.0
+Isolate genomes,GC-losing,69,12,0,1.0,0.757506,1.0,0.000488
+Isolate genomes,GC-gaining,34,1,5,0.833333,0.436497,0.969947,0.21875
+Recovered on normalized branch lengths,GC-losing,226,46,4,0.92,0.811618,0.96845,0.0
+Recovered on normalized branch lengths,GC-gaining,100,1,22,0.956522,0.790088,0.992283,6e-06
+One pair per family,GC-losing,192,36,6,0.857143,0.721589,0.93284,3e-06
+One pair per family,GC-gaining,121,1,32,0.969697,0.846813,0.994631,0.0
+After six-frame search,GC-losing,327,61,6,0.910448,0.818072,0.958309,0.0
+After six-frame search,GC-gaining,180,1,35,0.972222,0.858303,0.99508,0.0

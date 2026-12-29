@@ -1,0 +1,37 @@
+group,gene,genome_pairs,lacks,uniquely_has,net_change_pct,ci95_low,ci95_high
+GC-losing,mutY,327,61,7,-16.514,-21.407,-11.927
+GC-losing,mutM,327,28,5,-7.034,-10.398,-3.67
+GC-losing,mutT,327,54,17,-11.315,-16.208,-6.728
+GC-losing,ogt,327,47,10,-11.315,-15.596,-7.034
+GC-losing,vsr,327,79,14,-19.878,-25.076,-14.373
+GC-losing,ung,327,13,5,-2.446,-4.893,0.0
+GC-losing,mutS,327,16,3,-3.976,-6.728,-1.223
+GC-losing,ku,327,46,10,-11.009,-15.291,-6.728
+GC-losing,ligD,327,49,10,-11.927,-16.216,-7.339
+GC-losing,dnaE2,327,60,6,-16.514,-21.101,-12.232
+GC-losing,dinB,327,84,19,-19.878,-25.688,-14.373
+GC-losing,dnaE,327,1,0,-0.306,-0.917,0.0
+GC-gaining,mutY,180,2,40,21.111,15.0,27.778
+GC-gaining,mutM,180,4,11,3.889,0.0,7.792
+GC-gaining,mutT,180,16,19,1.667,-4.444,7.792
+GC-gaining,ogt,180,2,16,7.778,3.333,12.222
+GC-gaining,vsr,180,14,30,8.889,1.667,16.111
+GC-gaining,ung,180,8,4,-2.222,-6.111,1.667
+GC-gaining,mutS,180,0,6,3.333,1.111,6.111
+GC-gaining,ku,180,8,17,5.0,-0.556,10.556
+GC-gaining,ligD,180,14,20,3.333,-2.778,9.444
+GC-gaining,dnaE2,180,2,16,7.778,3.333,12.222
+GC-gaining,dinB,180,16,21,2.778,-3.889,9.444
+GC-gaining,dnaE,180,1,0,-0.556,-1.667,0.0
+Unshifted controls,mutY,166,11,10,-0.602,-6.024,4.819
+Unshifted controls,mutM,166,10,9,-0.602,-6.024,4.819
+Unshifted controls,mutT,166,9,15,3.614,-2.41,9.639
+Unshifted controls,ogt,166,10,4,-3.614,-7.831,0.602
+Unshifted controls,vsr,166,17,15,-1.205,-7.831,5.422
+Unshifted controls,ung,166,9,2,-4.217,-8.434,-0.602
+Unshifted controls,mutS,166,4,2,-1.205,-4.217,1.807
+Unshifted controls,ku,166,9,10,0.602,-4.819,5.422
+Unshifted controls,ligD,166,13,17,2.41,-4.217,8.434
+Unshifted controls,dnaE2,166,7,3,-2.41,-6.024,1.205
+Unshifted controls,dinB,166,6,5,-0.602,-4.819,3.012
+Unshifted controls,dnaE,166,0,1,0.602,0.0,1.807

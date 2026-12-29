@@ -1,0 +1,6 @@
+subset,species_pairs,mean_GC_difference,ci95_low,ci95_high,signed_rank_p
+All pairs,206,4.801779,3.559465,6.084569,0.0
+Same terminal oxidases,141,4.009482,2.629207,5.399219,1e-06
+Same five oxygen-related genes,59,3.570968,1.3388,5.817507,0.010057
+Both with heme-copper oxidase,61,1.615397,-0.209855,3.615578,0.164569
+Neither oxidase,64,5.66151,3.456718,7.927515,2.8e-05
